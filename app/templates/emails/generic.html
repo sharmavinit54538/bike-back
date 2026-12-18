@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ heading | default('MotoParts Update') }}</h2>
+<p>{{ message }}</p>
+{% if extra_line %}<p><strong>{{ extra_line }}</strong></p>{% endif %}
+{% if action_url %}<p><a class="btn" href="{{ action_url }}">{{ action_label | default('View Details') }}</a></p>{% endif %}
+{% endblock %}

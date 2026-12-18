@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Welcome to MotoParts, {{ name | default('Rider') }}!</h2>
+<p>Your account has been created and verified. Add your motorcycle to <strong>My Garage</strong> to discover 100% compatible OEM and performance spare parts.</p>
+<p><a class="btn" href="{{ frontend_url }}/garage">Open My Garage</a></p>
+{% endblock %}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{{ subject }}</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f6; margin: 0; padding: 24px; color: #18181b; }
+    .card { max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 10px; overflow: hidden; border: 1px solid #e4e4e7; }
+    .header { background: #111827; color: #ffffff; padding: 20px 28px; }
+    .brand { font-size: 20px; font-weight: 700; letter-spacing: 1px; color: #ff671f; }
+    .body { padding: 28px; line-height: 1.6; }
+    .otp-box { background: #fff7ed; border: 1px dashed #ff671f; border-radius: 8px; padding: 16px; text-align: center; font-size: 28px; font-weight: 700; letter-spacing: 6px; color: #ea580c; margin: 20px 0; }
+    .footer { background: #f9fafb; padding: 16px 28px; font-size: 12px; color: #71717a; border-top: 1px solid #e4e4e7; }
+    .btn { display: inline-block; background: #ff671f; color: #ffffff !important; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="brand">MOTOPARTS INDIA</div>
+    </div>
+    <div class="body">
+      {% block content %}{% endblock %}
+    </div>
+    <div class="footer">
+      MotoParts E-Commerce &bull; Genuine OEM &amp; Performance Motorcycle Spare Parts<br />
+      If you did not initiate this request, please ignore this email or contact support.
+    </div>
+  </div>
+</body>
+</html>

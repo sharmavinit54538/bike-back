@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Order Confirmed: {{ order_number }}</h2>
+<p>Hi {{ customer_name | default('Rider') }},</p>
+<p>Thank you for ordering with MotoParts! Your order <strong>{{ order_number }}</strong> totaling <strong>INR {{ total_amount }}</strong> ({{ payment_method | upper }}) has been confirmed.</p>
+<p>Estimated delivery date: <strong>{{ estimated_delivery_date | default('3-5 business days') }}</strong></p>
+<p><a class="btn" href="{{ frontend_url }}/account/orders">Track Order</a></p>
+{% endblock %}

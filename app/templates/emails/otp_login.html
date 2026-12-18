@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Your MotoParts Verification Code</h2>
+<p>Use the one-time verification code below to sign in to your MotoParts account:</p>
+<div class="otp-box">{{ otp }}</div>
+<p>This code is valid for <strong>{{ expires_minutes | default(5) }} minutes</strong>. Never share this code with anyone.</p>
+{% endblock %}

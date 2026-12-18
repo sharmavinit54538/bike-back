@@ -5,10 +5,10 @@ All settings are loaded from environment variables with validation.
 """
 from functools import lru_cache
 from pathlib import Path
-from typing import List, Optional
+from typing import Annotated, List, Optional
 
 from pydantic import Field, field_validator
-from pydantic_settings import BaseSettings, SettingsConfigDict
+from pydantic_settings import BaseSettings, NoDecode, SettingsConfigDict
 
 
 class Settings(BaseSettings):
@@ -114,7 +114,7 @@ class Settings(BaseSettings):
     CELERY_RESULT_BACKEND: str = "redis://localhost:6379/2"
     CELERY_TASK_SERIALIZER: str = "json"
     CELERY_RESULT_SERIALIZER: str = "json"
-    CELERY_ACCEPT_CONTENT: List[str] = ["json"]
+    CELERY_ACCEPT_CONTENT: Annotated[List[str], NoDecode] = ["json"]
     CELERY_TIMEZONE: str = "Asia/Kolkata"
     CELERY_ENABLE_UTC: bool = True
     CELERY_TASK_TRACK_STARTED: bool = True
@@ -139,8 +139,8 @@ class Settings(BaseSettings):
     # Frontend & CORS
     # -------------------------------------------------------------------------
     FRONTEND_URL: str = "http://localhost:3000"
-    CORS_ORIGINS: List[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
-    ALLOWED_HOSTS: List[str] = ["localhost", "127.0.0.1", "0.0.0.0"]
+    CORS_ORIGINS: Annotated[List[str], NoDecode] = ["http://localhost:3000", "http://127.0.0.1:3000"]
+    ALLOWED_HOSTS: Annotated[List[str], NoDecode] = ["localhost", "127.0.0.1", "0.0.0.0", "testserver"]
 
     # -------------------------------------------------------------------------
     # Currency & Localization
@@ -148,7 +148,7 @@ class Settings(BaseSettings):
     DEFAULT_CURRENCY: str = "INR"
     DEFAULT_TIMEZONE: str = "Asia/Kolkata"
     DEFAULT_LOCALE: str = "en_IN"
-    SUPPORTED_LOCALES: List[str] = ["en_IN", "hi_IN"]
+    SUPPORTED_LOCALES: Annotated[List[str], NoDecode] = ["en_IN", "hi_IN"]
 
     # -------------------------------------------------------------------------
     # Business Settings
@@ -176,7 +176,7 @@ class Settings(BaseSettings):
     RATE_LIMIT_API_GENERAL: int = 100
     RATE_LIMIT_API_SEARCH: int = 30
     RATE_LIMIT_UPLOAD: int = 20
-    TRUSTED_PROXIES: List[str] = ["127.0.0.1", "::1"]
+    TRUSTED_PROXIES: Annotated[List[str], NoDecode] = ["127.0.0.1", "::1"]
 
     # -------------------------------------------------------------------------
     # Logging
@@ -231,32 +231,15 @@ class Settings(BaseSettings):
             raise ValueError(f"STORAGE_BACKEND must be one of {allowed}")
         return v
 
-    @field_validator("CORS_ORIGINS", mode="before")
+    @field_validator("CORS_ORIGINS", "ALLOWED_HOSTS", "TRUSTED_PROXIES", "SUPPORTED_LOCALES", "CELERY_ACCEPT_CONTENT", mode="before")
     @classmethod
-    def parse_cors_origins(cls, v: str | List[str]) -> List[str]:
+    def parse_str_list(cls, v: str | List[str]) -> List[str]:
         if isinstance(v, str):
-            return [origin.strip() for origin in v.split(",")]
-        return v
-
-    @field_validator("ALLOWED_HOSTS", mode="before")
-    @classmethod
-    def parse_allowed_hosts(cls, v: str | List[str]) -> List[str]:
-        if isinstance(v, str):
-            return [host.strip() for host in v.split(",")]
-        return v
-
-    @field_validator("TRUSTED_PROXIES", mode="before")
-    @classmethod
-    def parse_trusted_proxies(cls, v: str | List[str]) -> List[str]:
-        if isinstance(v, str):
-            return [proxy.strip() for proxy in v.split(",")]
-        return v
-
-    @field_validator("SUPPORTED_LOCALES", mode="before")
-    @classmethod
-    def parse_supported_locales(cls, v: str | List[str]) -> List[str]:
-        if isinstance(v, str):
-            return [locale.strip() for locale in v.split(",")]
+            s = v.strip()
+            if s.startswith("["):
+                import json
+                return [str(x).strip() for x in json.loads(s)]
+            return [item.strip() for item in s.split(",") if item.strip()]
         return v
 
     # -------------------------------------------------------------------------
