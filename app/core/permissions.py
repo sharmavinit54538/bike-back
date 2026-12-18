@@ -4,8 +4,8 @@ Role-based access control (RBAC) system.
 Exactly three roles: CUSTOMER, ADMIN, DELIVERY
 """
 from enum import Enum
-from functools wraps
-from typing import Callable, List, Optional, Set
+from functools import wraps
+from typing import Any, Callable, List, Optional, Set
 
 from fastapi import Depends, HTTPException, status
 
@@ -203,7 +203,7 @@ require_any_user = require_role(Role.CUSTOMER, Role.ADMIN, Role.DELIVERY)  # Any
 # -----------------------------------------------------------------------------
 
 async def validate_resource_ownership(
-    resource_user_id: str,
+    resource_user_id: Any,
     current_user: User,
     allow_admin: bool = True,
 ) -> None:
@@ -218,10 +218,10 @@ async def validate_resource_ownership(
     Raises:
         AuthorizationError: If user doesn't own resource and isn't admin (or admin not allowed)
     """
-    if current_user.id == resource_user_id:
+    if str(current_user.id) == str(resource_user_id):
         return
 
-    if allow_admin and current_user.role == Role.ADMIN:
+    if allow_admin and Role(current_user.role) == Role.ADMIN:
         return
 
     raise AuthorizationError(
@@ -231,7 +231,7 @@ async def validate_resource_ownership(
 
 
 async def validate_delivery_assignment(
-    assignment_delivery_user_id: str,
+    assignment_delivery_user_id: Any,
     current_user: User,
 ) -> None:
     """
@@ -244,13 +244,13 @@ async def validate_delivery_assignment(
     Raises:
         AuthorizationError: If user doesn't own the assignment
     """
-    if current_user.role != Role.DELIVERY:
+    if Role(current_user.role) != Role.DELIVERY:
         raise AuthorizationError(
             message="Only delivery personnel can access this resource",
             error_code="FORBIDDEN",
         )
 
-    if current_user.id != assignment_delivery_user_id:
+    if str(current_user.id) != str(assignment_delivery_user_id):
         raise AuthorizationError(
             message="You are not assigned to this delivery",
             error_code="FORBIDDEN",

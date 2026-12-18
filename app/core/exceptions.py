@@ -162,8 +162,12 @@ class ServiceUnavailableError(AppException):
 class OTPExpiredError(AuthenticationError):
     """OTP has expired."""
 
-    def __ __init__(self, message: str = "OTP has expired"):
-        super().__init__(message=message, error_code="OTP_EXPIRED")
+    def __init__(self, message: str = "OTP has expired"):
+        super().__init__(
+            message=message,
+            error_code="OTP_EXPIRED",
+        )
+        self.status_code = 400
 
 
 class OTPInvalidError(AuthenticationError):
@@ -171,6 +175,7 @@ class OTPInvalidError(AuthenticationError):
 
     def __init__(self, message: str = "Invalid OTP", attempts_remaining: int = 0):
         super().__init__(message=message, error_code="OTP_INVALID")
+        self.status_code = 400
         self.details["attempts_remaining"] = attempts_remaining
 
 
@@ -179,6 +184,7 @@ class OTPMaxAttemptsError(AuthenticationError):
 
     def __init__(self, message: str = "Maximum verification attempts exceeded"):
         super().__init__(message=message, error_code="OTP_MAX_ATTEMPTS")
+        self.status_code = 400
 
 
 class OTPResendCooldownError(AuthenticationError):
@@ -186,6 +192,7 @@ class OTPResendCooldownError(AuthenticationError):
 
     def __init__(self, message: str = "Please wait before requesting another OTP", retry_after: int = 60):
         super().__init__(message=message, error_code="OTP_RESEND_COOLDOWN")
+        self.status_code = 429
         self.details["retry_after_seconds"] = retry_after
 
 
@@ -200,6 +207,7 @@ class InsufficientStockError(UnprocessableEntityError):
         available: int = 0,
     ):
         super().__init__(message=message, error_code="INSUFFICIENT_STOCK")
+        self.status_code = 409
         self.details.update({
             "product_id": product_id,
             "requested_quantity": requested,
@@ -228,6 +236,7 @@ class CouponInvalidError(UnprocessableEntityError):
 
     def __init__(self, message: str = "Invalid or expired coupon"):
         super().__init__(message=message, error_code="COUPON_INVALID")
+        self.status_code = 400
 
 
 class CouponLimitExceededError(UnprocessableEntityError):
@@ -235,13 +244,15 @@ class CouponLimitExceededError(UnprocessableEntityError):
 
     def __init__(self, message: str = "Coupon usage limit exceeded"):
         super().__init__(message=message, error_code="COUPON_LIMIT_EXCEEDED")
+        self.status_code = 400
 
 
 class AddressNotServiceableError(UnprocessableEntityError):
     """Delivery not available to address."""
 
-    def __ __init__(self, message: str = "Delivery not available to this address"):
+    def __init__(self, message: str = "Delivery not available to this address"):
         super().__init__(message=message, error_code="ADDRESS_NOT_SERVICEABLE")
+        self.status_code = 400
 
 
 class OrderNotCancellableError(UnprocessableEntityError):
@@ -272,6 +283,7 @@ class DeliveryOTPInvalidError(AuthenticationError):
 
     def __init__(self, message: str = "Invalid delivery OTP"):
         super().__init__(message=message, error_code="DELIVERY_OTP_INVALID")
+        self.status_code = 400
 
 
 class DeliveryOTPExpiredError(AuthenticationError):
@@ -279,6 +291,7 @@ class DeliveryOTPExpiredError(AuthenticationError):
 
     def __init__(self, message: str = "Delivery OTP has expired"):
         super().__init__(message=message, error_code="DELIVERY_OTP_EXPIRED")
+        self.status_code = 400
 
 
 class IdempotencyKeyError(ConflictError):

@@ -1,0 +1,3720 @@
+{
+  "version": "1.0.0",
+  "total_products": 58,
+  "total_images": 290,
+  "storage_prefix": "products",
+  "products": [
+    {
+      "frontend_id": "prod-01",
+      "sku": "MP-BRM-001",
+      "name": "Brake pads",
+      "primary_image": "/storage/products/MP-BRM-001/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BRM-001/01.webp",
+          "url": "/storage/products/MP-BRM-001/01.webp",
+          "legacy_path": "/images/products/MP-BRM-001/01.webp",
+          "alt_text": "Brake pads (MP-BRM-001) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 14490
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BRM-001/02.webp",
+          "url": "/storage/products/MP-BRM-001/02.webp",
+          "legacy_path": "/images/products/MP-BRM-001/02.webp",
+          "alt_text": "Brake pads (MP-BRM-001) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 13364
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BRM-001/03.webp",
+          "url": "/storage/products/MP-BRM-001/03.webp",
+          "legacy_path": "/images/products/MP-BRM-001/03.webp",
+          "alt_text": "Brake pads (MP-BRM-001) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5634
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BRM-001/04.webp",
+          "url": "/storage/products/MP-BRM-001/04.webp",
+          "legacy_path": "/images/products/MP-BRM-001/04.webp",
+          "alt_text": "Brake pads (MP-BRM-001) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6754
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BRM-001/05.webp",
+          "url": "/storage/products/MP-BRM-001/05.webp",
+          "legacy_path": "/images/products/MP-BRM-001/05.webp",
+          "alt_text": "Brake pads (MP-BRM-001) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3966
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-02",
+      "sku": "MP-MOT-002",
+      "name": "7100 engine oil",
+      "primary_image": "/storage/products/MP-MOT-002/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-MOT-002/01.webp",
+          "url": "/storage/products/MP-MOT-002/01.webp",
+          "legacy_path": "/images/products/MP-MOT-002/01.webp",
+          "alt_text": "7100 engine oil (MP-MOT-002) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 9920
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-MOT-002/02.webp",
+          "url": "/storage/products/MP-MOT-002/02.webp",
+          "legacy_path": "/images/products/MP-MOT-002/02.webp",
+          "alt_text": "7100 engine oil (MP-MOT-002) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 10452
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-MOT-002/03.webp",
+          "url": "/storage/products/MP-MOT-002/03.webp",
+          "legacy_path": "/images/products/MP-MOT-002/03.webp",
+          "alt_text": "7100 engine oil (MP-MOT-002) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3806
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-MOT-002/04.webp",
+          "url": "/storage/products/MP-MOT-002/04.webp",
+          "legacy_path": "/images/products/MP-MOT-002/04.webp",
+          "alt_text": "7100 engine oil (MP-MOT-002) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9154
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-MOT-002/05.webp",
+          "url": "/storage/products/MP-MOT-002/05.webp",
+          "legacy_path": "/images/products/MP-MOT-002/05.webp",
+          "alt_text": "7100 engine oil (MP-MOT-002) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5512
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-03",
+      "sku": "MP-ROL-003",
+      "name": "X-ring chain and sprockets",
+      "primary_image": "/storage/products/MP-ROL-003/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-ROL-003/01.webp",
+          "url": "/storage/products/MP-ROL-003/01.webp",
+          "legacy_path": "/images/products/MP-ROL-003/01.webp",
+          "alt_text": "X-ring chain and sprockets (MP-ROL-003) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 18402
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-ROL-003/02.webp",
+          "url": "/storage/products/MP-ROL-003/02.webp",
+          "legacy_path": "/images/products/MP-ROL-003/02.webp",
+          "alt_text": "X-ring chain and sprockets (MP-ROL-003) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 15802
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-ROL-003/03.webp",
+          "url": "/storage/products/MP-ROL-003/03.webp",
+          "legacy_path": "/images/products/MP-ROL-003/03.webp",
+          "alt_text": "X-ring chain and sprockets (MP-ROL-003) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7850
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-ROL-003/04.webp",
+          "url": "/storage/products/MP-ROL-003/04.webp",
+          "legacy_path": "/images/products/MP-ROL-003/04.webp",
+          "alt_text": "X-ring chain and sprockets (MP-ROL-003) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 14370
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-ROL-003/05.webp",
+          "url": "/storage/products/MP-ROL-003/05.webp",
+          "legacy_path": "/images/products/MP-ROL-003/05.webp",
+          "alt_text": "X-ring chain and sprockets (MP-ROL-003) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 17664
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-04",
+      "sku": "MP-NGK-004",
+      "name": "CR8EIX plug",
+      "primary_image": "/storage/products/MP-NGK-004/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-NGK-004/01.webp",
+          "url": "/storage/products/MP-NGK-004/01.webp",
+          "legacy_path": "/images/products/MP-NGK-004/01.webp",
+          "alt_text": "CR8EIX plug (MP-NGK-004) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 5132
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-NGK-004/02.webp",
+          "url": "/storage/products/MP-NGK-004/02.webp",
+          "legacy_path": "/images/products/MP-NGK-004/02.webp",
+          "alt_text": "CR8EIX plug (MP-NGK-004) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7174
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-NGK-004/03.webp",
+          "url": "/storage/products/MP-NGK-004/03.webp",
+          "legacy_path": "/images/products/MP-NGK-004/03.webp",
+          "alt_text": "CR8EIX plug (MP-NGK-004) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5460
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-NGK-004/04.webp",
+          "url": "/storage/products/MP-NGK-004/04.webp",
+          "legacy_path": "/images/products/MP-NGK-004/04.webp",
+          "alt_text": "CR8EIX plug (MP-NGK-004) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6894
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-NGK-004/05.webp",
+          "url": "/storage/products/MP-NGK-004/05.webp",
+          "legacy_path": "/images/products/MP-NGK-004/05.webp",
+          "alt_text": "CR8EIX plug (MP-NGK-004) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4790
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-05",
+      "sku": "MP-REG-005",
+      "name": "Oil filter kit",
+      "primary_image": "/storage/products/MP-REG-005/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-REG-005/01.webp",
+          "url": "/storage/products/MP-REG-005/01.webp",
+          "legacy_path": "/images/products/MP-REG-005/01.webp",
+          "alt_text": "Oil filter kit (MP-REG-005) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 6852
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-REG-005/02.webp",
+          "url": "/storage/products/MP-REG-005/02.webp",
+          "legacy_path": "/images/products/MP-REG-005/02.webp",
+          "alt_text": "Oil filter kit (MP-REG-005) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7428
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-REG-005/03.webp",
+          "url": "/storage/products/MP-REG-005/03.webp",
+          "legacy_path": "/images/products/MP-REG-005/03.webp",
+          "alt_text": "Oil filter kit (MP-REG-005) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6626
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-REG-005/04.webp",
+          "url": "/storage/products/MP-REG-005/04.webp",
+          "legacy_path": "/images/products/MP-REG-005/04.webp",
+          "alt_text": "Oil filter kit (MP-REG-005) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11100
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-REG-005/05.webp",
+          "url": "/storage/products/MP-REG-005/05.webp",
+          "legacy_path": "/images/products/MP-REG-005/05.webp",
+          "alt_text": "Oil filter kit (MP-REG-005) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6890
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-eng-01",
+      "sku": "MP-KTM-101",
+      "name": "Piston kit",
+      "primary_image": "/storage/products/MP-KTM-101/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-KTM-101/01.webp",
+          "url": "/storage/products/MP-KTM-101/01.webp",
+          "legacy_path": "/images/products/MP-KTM-101/01.webp",
+          "alt_text": "Piston kit (MP-KTM-101) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 8948
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-KTM-101/02.webp",
+          "url": "/storage/products/MP-KTM-101/02.webp",
+          "legacy_path": "/images/products/MP-KTM-101/02.webp",
+          "alt_text": "Piston kit (MP-KTM-101) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8762
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-KTM-101/03.webp",
+          "url": "/storage/products/MP-KTM-101/03.webp",
+          "legacy_path": "/images/products/MP-KTM-101/03.webp",
+          "alt_text": "Piston kit (MP-KTM-101) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7732
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-KTM-101/04.webp",
+          "url": "/storage/products/MP-KTM-101/04.webp",
+          "legacy_path": "/images/products/MP-KTM-101/04.webp",
+          "alt_text": "Piston kit (MP-KTM-101) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8206
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-KTM-101/05.webp",
+          "url": "/storage/products/MP-KTM-101/05.webp",
+          "legacy_path": "/images/products/MP-KTM-101/05.webp",
+          "alt_text": "Piston kit (MP-KTM-101) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8858
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-eng-02",
+      "sku": "MP-REG-102",
+      "name": "Gasket kit",
+      "primary_image": "/storage/products/MP-REG-102/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-REG-102/01.webp",
+          "url": "/storage/products/MP-REG-102/01.webp",
+          "legacy_path": "/images/products/MP-REG-102/01.webp",
+          "alt_text": "Gasket kit (MP-REG-102) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 9982
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-REG-102/02.webp",
+          "url": "/storage/products/MP-REG-102/02.webp",
+          "legacy_path": "/images/products/MP-REG-102/02.webp",
+          "alt_text": "Gasket kit (MP-REG-102) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8748
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-REG-102/03.webp",
+          "url": "/storage/products/MP-REG-102/03.webp",
+          "legacy_path": "/images/products/MP-REG-102/03.webp",
+          "alt_text": "Gasket kit (MP-REG-102) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9122
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-REG-102/04.webp",
+          "url": "/storage/products/MP-REG-102/04.webp",
+          "legacy_path": "/images/products/MP-REG-102/04.webp",
+          "alt_text": "Gasket kit (MP-REG-102) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7840
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-REG-102/05.webp",
+          "url": "/storage/products/MP-REG-102/05.webp",
+          "legacy_path": "/images/products/MP-REG-102/05.webp",
+          "alt_text": "Gasket kit (MP-REG-102) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 10322
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-eng-03",
+      "sku": "MP-BSH-103",
+      "name": "Timing chain",
+      "primary_image": "/storage/products/MP-BSH-103/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BSH-103/01.webp",
+          "url": "/storage/products/MP-BSH-103/01.webp",
+          "legacy_path": "/images/products/MP-BSH-103/01.webp",
+          "alt_text": "Timing chain (MP-BSH-103) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7898
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BSH-103/02.webp",
+          "url": "/storage/products/MP-BSH-103/02.webp",
+          "legacy_path": "/images/products/MP-BSH-103/02.webp",
+          "alt_text": "Timing chain (MP-BSH-103) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8138
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BSH-103/03.webp",
+          "url": "/storage/products/MP-BSH-103/03.webp",
+          "legacy_path": "/images/products/MP-BSH-103/03.webp",
+          "alt_text": "Timing chain (MP-BSH-103) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7244
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BSH-103/04.webp",
+          "url": "/storage/products/MP-BSH-103/04.webp",
+          "legacy_path": "/images/products/MP-BSH-103/04.webp",
+          "alt_text": "Timing chain (MP-BSH-103) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7434
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BSH-103/05.webp",
+          "url": "/storage/products/MP-BSH-103/05.webp",
+          "legacy_path": "/images/products/MP-BSH-103/05.webp",
+          "alt_text": "Timing chain (MP-BSH-103) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6642
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-eng-04",
+      "sku": "MP-KTM-104",
+      "name": "Valve set",
+      "primary_image": "/storage/products/MP-KTM-104/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-KTM-104/01.webp",
+          "url": "/storage/products/MP-KTM-104/01.webp",
+          "legacy_path": "/images/products/MP-KTM-104/01.webp",
+          "alt_text": "Valve set (MP-KTM-104) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 4138
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-KTM-104/02.webp",
+          "url": "/storage/products/MP-KTM-104/02.webp",
+          "legacy_path": "/images/products/MP-KTM-104/02.webp",
+          "alt_text": "Valve set (MP-KTM-104) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4800
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-KTM-104/03.webp",
+          "url": "/storage/products/MP-KTM-104/03.webp",
+          "legacy_path": "/images/products/MP-KTM-104/03.webp",
+          "alt_text": "Valve set (MP-KTM-104) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4286
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-KTM-104/04.webp",
+          "url": "/storage/products/MP-KTM-104/04.webp",
+          "legacy_path": "/images/products/MP-KTM-104/04.webp",
+          "alt_text": "Valve set (MP-KTM-104) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4576
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-KTM-104/05.webp",
+          "url": "/storage/products/MP-KTM-104/05.webp",
+          "legacy_path": "/images/products/MP-KTM-104/05.webp",
+          "alt_text": "Valve set (MP-KTM-104) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3598
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-eng-05",
+      "sku": "MP-REG-105",
+      "name": "Cylinder kit",
+      "primary_image": "/storage/products/MP-REG-105/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-REG-105/01.webp",
+          "url": "/storage/products/MP-REG-105/01.webp",
+          "legacy_path": "/images/products/MP-REG-105/01.webp",
+          "alt_text": "Cylinder kit (MP-REG-105) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 11012
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-REG-105/02.webp",
+          "url": "/storage/products/MP-REG-105/02.webp",
+          "legacy_path": "/images/products/MP-REG-105/02.webp",
+          "alt_text": "Cylinder kit (MP-REG-105) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11674
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-REG-105/03.webp",
+          "url": "/storage/products/MP-REG-105/03.webp",
+          "legacy_path": "/images/products/MP-REG-105/03.webp",
+          "alt_text": "Cylinder kit (MP-REG-105) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9936
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-REG-105/04.webp",
+          "url": "/storage/products/MP-REG-105/04.webp",
+          "legacy_path": "/images/products/MP-REG-105/04.webp",
+          "alt_text": "Cylinder kit (MP-REG-105) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11348
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-REG-105/05.webp",
+          "url": "/storage/products/MP-REG-105/05.webp",
+          "legacy_path": "/images/products/MP-REG-105/05.webp",
+          "alt_text": "Cylinder kit (MP-REG-105) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 10424
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-eng-06",
+      "sku": "MP-SKF-106",
+      "name": "Crank bearing",
+      "primary_image": "/storage/products/MP-SKF-106/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-SKF-106/01.webp",
+          "url": "/storage/products/MP-SKF-106/01.webp",
+          "legacy_path": "/images/products/MP-SKF-106/01.webp",
+          "alt_text": "Crank bearing (MP-SKF-106) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 8862
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-SKF-106/02.webp",
+          "url": "/storage/products/MP-SKF-106/02.webp",
+          "legacy_path": "/images/products/MP-SKF-106/02.webp",
+          "alt_text": "Crank bearing (MP-SKF-106) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7988
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-SKF-106/03.webp",
+          "url": "/storage/products/MP-SKF-106/03.webp",
+          "legacy_path": "/images/products/MP-SKF-106/03.webp",
+          "alt_text": "Crank bearing (MP-SKF-106) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 2868
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-SKF-106/04.webp",
+          "url": "/storage/products/MP-SKF-106/04.webp",
+          "legacy_path": "/images/products/MP-SKF-106/04.webp",
+          "alt_text": "Crank bearing (MP-SKF-106) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7212
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-SKF-106/05.webp",
+          "url": "/storage/products/MP-SKF-106/05.webp",
+          "legacy_path": "/images/products/MP-SKF-106/05.webp",
+          "alt_text": "Crank bearing (MP-SKF-106) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8550
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-06",
+      "sku": "MP-BMC-006",
+      "name": "Air filter",
+      "primary_image": "/storage/products/MP-BMC-006/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BMC-006/01.webp",
+          "url": "/storage/products/MP-BMC-006/01.webp",
+          "legacy_path": "/images/products/MP-BMC-006/01.webp",
+          "alt_text": "Air filter (MP-BMC-006) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 15024
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BMC-006/02.webp",
+          "url": "/storage/products/MP-BMC-006/02.webp",
+          "legacy_path": "/images/products/MP-BMC-006/02.webp",
+          "alt_text": "Air filter (MP-BMC-006) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 15152
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BMC-006/03.webp",
+          "url": "/storage/products/MP-BMC-006/03.webp",
+          "legacy_path": "/images/products/MP-BMC-006/03.webp",
+          "alt_text": "Air filter (MP-BMC-006) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 10376
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BMC-006/04.webp",
+          "url": "/storage/products/MP-BMC-006/04.webp",
+          "legacy_path": "/images/products/MP-BMC-006/04.webp",
+          "alt_text": "Air filter (MP-BMC-006) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 14040
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BMC-006/05.webp",
+          "url": "/storage/products/MP-BMC-006/05.webp",
+          "legacy_path": "/images/products/MP-BMC-006/05.webp",
+          "alt_text": "Air filter (MP-BMC-006) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11342
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-07",
+      "sku": "MP-AMR-007",
+      "name": "Battery",
+      "primary_image": "/storage/products/MP-AMR-007/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-AMR-007/01.webp",
+          "url": "/storage/products/MP-AMR-007/01.webp",
+          "legacy_path": "/images/products/MP-AMR-007/01.webp",
+          "alt_text": "Battery (MP-AMR-007) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7814
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-AMR-007/02.webp",
+          "url": "/storage/products/MP-AMR-007/02.webp",
+          "legacy_path": "/images/products/MP-AMR-007/02.webp",
+          "alt_text": "Battery (MP-AMR-007) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 10184
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-AMR-007/03.webp",
+          "url": "/storage/products/MP-AMR-007/03.webp",
+          "legacy_path": "/images/products/MP-AMR-007/03.webp",
+          "alt_text": "Battery (MP-AMR-007) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3602
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-AMR-007/04.webp",
+          "url": "/storage/products/MP-AMR-007/04.webp",
+          "legacy_path": "/images/products/MP-AMR-007/04.webp",
+          "alt_text": "Battery (MP-AMR-007) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6812
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-AMR-007/05.webp",
+          "url": "/storage/products/MP-AMR-007/05.webp",
+          "legacy_path": "/images/products/MP-AMR-007/05.webp",
+          "alt_text": "Battery (MP-AMR-007) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5070
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-08",
+      "sku": "MP-APL-008",
+      "name": "Rear tyre",
+      "primary_image": "/storage/products/MP-APL-008/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-APL-008/01.webp",
+          "url": "/storage/products/MP-APL-008/01.webp",
+          "legacy_path": "/images/products/MP-APL-008/01.webp",
+          "alt_text": "Rear tyre (MP-APL-008) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 4832
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-APL-008/02.webp",
+          "url": "/storage/products/MP-APL-008/02.webp",
+          "legacy_path": "/images/products/MP-APL-008/02.webp",
+          "alt_text": "Rear tyre (MP-APL-008) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7836
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-APL-008/03.webp",
+          "url": "/storage/products/MP-APL-008/03.webp",
+          "legacy_path": "/images/products/MP-APL-008/03.webp",
+          "alt_text": "Rear tyre (MP-APL-008) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8424
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-APL-008/04.webp",
+          "url": "/storage/products/MP-APL-008/04.webp",
+          "legacy_path": "/images/products/MP-APL-008/04.webp",
+          "alt_text": "Rear tyre (MP-APL-008) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7766
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-APL-008/05.webp",
+          "url": "/storage/products/MP-APL-008/05.webp",
+          "legacy_path": "/images/products/MP-APL-008/05.webp",
+          "alt_text": "Rear tyre (MP-APL-008) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5416
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-09",
+      "sku": "MP-KTM-009",
+      "name": "Clutch",
+      "primary_image": "/storage/products/MP-KTM-009/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-KTM-009/01.webp",
+          "url": "/storage/products/MP-KTM-009/01.webp",
+          "legacy_path": "/images/products/MP-KTM-009/01.webp",
+          "alt_text": "Clutch (MP-KTM-009) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 12496
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-KTM-009/02.webp",
+          "url": "/storage/products/MP-KTM-009/02.webp",
+          "legacy_path": "/images/products/MP-KTM-009/02.webp",
+          "alt_text": "Clutch (MP-KTM-009) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 13042
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-KTM-009/03.webp",
+          "url": "/storage/products/MP-KTM-009/03.webp",
+          "legacy_path": "/images/products/MP-KTM-009/03.webp",
+          "alt_text": "Clutch (MP-KTM-009) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8268
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-KTM-009/04.webp",
+          "url": "/storage/products/MP-KTM-009/04.webp",
+          "legacy_path": "/images/products/MP-KTM-009/04.webp",
+          "alt_text": "Clutch (MP-KTM-009) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11602
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-KTM-009/05.webp",
+          "url": "/storage/products/MP-KTM-009/05.webp",
+          "legacy_path": "/images/products/MP-KTM-009/05.webp",
+          "alt_text": "Clutch (MP-KTM-009) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 13096
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-10",
+      "sku": "MP-SKF-010",
+      "name": "Steering bearings",
+      "primary_image": "/storage/products/MP-SKF-010/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-SKF-010/01.webp",
+          "url": "/storage/products/MP-SKF-010/01.webp",
+          "legacy_path": "/images/products/MP-SKF-010/01.webp",
+          "alt_text": "Steering bearings (MP-SKF-010) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 12498
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-SKF-010/02.webp",
+          "url": "/storage/products/MP-SKF-010/02.webp",
+          "legacy_path": "/images/products/MP-SKF-010/02.webp",
+          "alt_text": "Steering bearings (MP-SKF-010) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11642
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-SKF-010/03.webp",
+          "url": "/storage/products/MP-SKF-010/03.webp",
+          "legacy_path": "/images/products/MP-SKF-010/03.webp",
+          "alt_text": "Steering bearings (MP-SKF-010) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7860
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-SKF-010/04.webp",
+          "url": "/storage/products/MP-SKF-010/04.webp",
+          "legacy_path": "/images/products/MP-SKF-010/04.webp",
+          "alt_text": "Steering bearings (MP-SKF-010) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 10756
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-SKF-010/05.webp",
+          "url": "/storage/products/MP-SKF-010/05.webp",
+          "legacy_path": "/images/products/MP-SKF-010/05.webp",
+          "alt_text": "Steering bearings (MP-SKF-010) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11628
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-11",
+      "sku": "MP-AKR-011",
+      "name": "Muffler",
+      "primary_image": "/storage/products/MP-AKR-011/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-AKR-011/01.webp",
+          "url": "/storage/products/MP-AKR-011/01.webp",
+          "legacy_path": "/images/products/MP-AKR-011/01.webp",
+          "alt_text": "Muffler (MP-AKR-011) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7262
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-AKR-011/02.webp",
+          "url": "/storage/products/MP-AKR-011/02.webp",
+          "legacy_path": "/images/products/MP-AKR-011/02.webp",
+          "alt_text": "Muffler (MP-AKR-011) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8352
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-AKR-011/03.webp",
+          "url": "/storage/products/MP-AKR-011/03.webp",
+          "legacy_path": "/images/products/MP-AKR-011/03.webp",
+          "alt_text": "Muffler (MP-AKR-011) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6656
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-AKR-011/04.webp",
+          "url": "/storage/products/MP-AKR-011/04.webp",
+          "legacy_path": "/images/products/MP-AKR-011/04.webp",
+          "alt_text": "Muffler (MP-AKR-011) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7402
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-AKR-011/05.webp",
+          "url": "/storage/products/MP-AKR-011/05.webp",
+          "legacy_path": "/images/products/MP-AKR-011/05.webp",
+          "alt_text": "Muffler (MP-AKR-011) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5602
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-12",
+      "sku": "MP-BSH-012",
+      "name": "Injector",
+      "primary_image": "/storage/products/MP-BSH-012/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BSH-012/01.webp",
+          "url": "/storage/products/MP-BSH-012/01.webp",
+          "legacy_path": "/images/products/MP-BSH-012/01.webp",
+          "alt_text": "Injector (MP-BSH-012) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7056
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BSH-012/02.webp",
+          "url": "/storage/products/MP-BSH-012/02.webp",
+          "legacy_path": "/images/products/MP-BSH-012/02.webp",
+          "alt_text": "Injector (MP-BSH-012) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7866
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BSH-012/03.webp",
+          "url": "/storage/products/MP-BSH-012/03.webp",
+          "legacy_path": "/images/products/MP-BSH-012/03.webp",
+          "alt_text": "Injector (MP-BSH-012) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5378
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BSH-012/04.webp",
+          "url": "/storage/products/MP-BSH-012/04.webp",
+          "legacy_path": "/images/products/MP-BSH-012/04.webp",
+          "alt_text": "Injector (MP-BSH-012) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7508
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BSH-012/05.webp",
+          "url": "/storage/products/MP-BSH-012/05.webp",
+          "legacy_path": "/images/products/MP-BSH-012/05.webp",
+          "alt_text": "Injector (MP-BSH-012) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5202
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-13",
+      "sku": "MP-BRE-013",
+      "name": "Brake rotor",
+      "primary_image": "/storage/products/MP-BRE-013/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BRE-013/01.webp",
+          "url": "/storage/products/MP-BRE-013/01.webp",
+          "legacy_path": "/images/products/MP-BRE-013/01.webp",
+          "alt_text": "Brake rotor (MP-BRE-013) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 16744
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BRE-013/02.webp",
+          "url": "/storage/products/MP-BRE-013/02.webp",
+          "legacy_path": "/images/products/MP-BRE-013/02.webp",
+          "alt_text": "Brake rotor (MP-BRE-013) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 13998
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BRE-013/03.webp",
+          "url": "/storage/products/MP-BRE-013/03.webp",
+          "legacy_path": "/images/products/MP-BRE-013/03.webp",
+          "alt_text": "Brake rotor (MP-BRE-013) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8948
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BRE-013/04.webp",
+          "url": "/storage/products/MP-BRE-013/04.webp",
+          "legacy_path": "/images/products/MP-BRE-013/04.webp",
+          "alt_text": "Brake rotor (MP-BRE-013) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12782
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BRE-013/05.webp",
+          "url": "/storage/products/MP-BRE-013/05.webp",
+          "legacy_path": "/images/products/MP-BRE-013/05.webp",
+          "alt_text": "Brake rotor (MP-BRE-013) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 16850
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-14",
+      "sku": "MP-MOT-014",
+      "name": "Chain lube",
+      "primary_image": "/storage/products/MP-MOT-014/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-MOT-014/01.webp",
+          "url": "/storage/products/MP-MOT-014/01.webp",
+          "legacy_path": "/images/products/MP-MOT-014/01.webp",
+          "alt_text": "Chain lube (MP-MOT-014) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 5800
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-MOT-014/02.webp",
+          "url": "/storage/products/MP-MOT-014/02.webp",
+          "legacy_path": "/images/products/MP-MOT-014/02.webp",
+          "alt_text": "Chain lube (MP-MOT-014) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5918
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-MOT-014/03.webp",
+          "url": "/storage/products/MP-MOT-014/03.webp",
+          "legacy_path": "/images/products/MP-MOT-014/03.webp",
+          "alt_text": "Chain lube (MP-MOT-014) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5386
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-MOT-014/04.webp",
+          "url": "/storage/products/MP-MOT-014/04.webp",
+          "legacy_path": "/images/products/MP-MOT-014/04.webp",
+          "alt_text": "Chain lube (MP-MOT-014) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5708
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-MOT-014/05.webp",
+          "url": "/storage/products/MP-MOT-014/05.webp",
+          "legacy_path": "/images/products/MP-MOT-014/05.webp",
+          "alt_text": "Chain lube (MP-MOT-014) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5968
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-15",
+      "sku": "MP-RE--015",
+      "name": "Crash guard",
+      "primary_image": "/storage/products/MP-RE--015/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-RE--015/01.webp",
+          "url": "/storage/products/MP-RE--015/01.webp",
+          "legacy_path": "/images/products/MP-RE--015/01.webp",
+          "alt_text": "Crash guard (MP-RE--015) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7824
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-RE--015/02.webp",
+          "url": "/storage/products/MP-RE--015/02.webp",
+          "legacy_path": "/images/products/MP-RE--015/02.webp",
+          "alt_text": "Crash guard (MP-RE--015) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8546
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-RE--015/03.webp",
+          "url": "/storage/products/MP-RE--015/03.webp",
+          "legacy_path": "/images/products/MP-RE--015/03.webp",
+          "alt_text": "Crash guard (MP-RE--015) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5934
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-RE--015/04.webp",
+          "url": "/storage/products/MP-RE--015/04.webp",
+          "legacy_path": "/images/products/MP-RE--015/04.webp",
+          "alt_text": "Crash guard (MP-RE--015) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8126
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-RE--015/05.webp",
+          "url": "/storage/products/MP-RE--015/05.webp",
+          "legacy_path": "/images/products/MP-RE--015/05.webp",
+          "alt_text": "Crash guard (MP-RE--015) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4968
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-16",
+      "sku": "MP-KTM-016",
+      "name": "Fork seals",
+      "primary_image": "/storage/products/MP-KTM-016/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-KTM-016/01.webp",
+          "url": "/storage/products/MP-KTM-016/01.webp",
+          "legacy_path": "/images/products/MP-KTM-016/01.webp",
+          "alt_text": "Fork seals (MP-KTM-016) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 10140
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-KTM-016/02.webp",
+          "url": "/storage/products/MP-KTM-016/02.webp",
+          "legacy_path": "/images/products/MP-KTM-016/02.webp",
+          "alt_text": "Fork seals (MP-KTM-016) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9978
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-KTM-016/03.webp",
+          "url": "/storage/products/MP-KTM-016/03.webp",
+          "legacy_path": "/images/products/MP-KTM-016/03.webp",
+          "alt_text": "Fork seals (MP-KTM-016) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4506
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-KTM-016/04.webp",
+          "url": "/storage/products/MP-KTM-016/04.webp",
+          "legacy_path": "/images/products/MP-KTM-016/04.webp",
+          "alt_text": "Fork seals (MP-KTM-016) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9548
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-KTM-016/05.webp",
+          "url": "/storage/products/MP-KTM-016/05.webp",
+          "legacy_path": "/images/products/MP-KTM-016/05.webp",
+          "alt_text": "Fork seals (MP-KTM-016) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4220
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-17",
+      "sku": "MP-BOS-017",
+      "name": "Headlight",
+      "primary_image": "/storage/products/MP-BOS-017/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BOS-017/01.webp",
+          "url": "/storage/products/MP-BOS-017/01.webp",
+          "legacy_path": "/images/products/MP-BOS-017/01.webp",
+          "alt_text": "Headlight (MP-BOS-017) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 19276
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BOS-017/02.webp",
+          "url": "/storage/products/MP-BOS-017/02.webp",
+          "legacy_path": "/images/products/MP-BOS-017/02.webp",
+          "alt_text": "Headlight (MP-BOS-017) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 15596
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BOS-017/03.webp",
+          "url": "/storage/products/MP-BOS-017/03.webp",
+          "legacy_path": "/images/products/MP-BOS-017/03.webp",
+          "alt_text": "Headlight (MP-BOS-017) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8440
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BOS-017/04.webp",
+          "url": "/storage/products/MP-BOS-017/04.webp",
+          "legacy_path": "/images/products/MP-BOS-017/04.webp",
+          "alt_text": "Headlight (MP-BOS-017) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11786
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BOS-017/05.webp",
+          "url": "/storage/products/MP-BOS-017/05.webp",
+          "legacy_path": "/images/products/MP-BOS-017/05.webp",
+          "alt_text": "Headlight (MP-BOS-017) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8250
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-18",
+      "sku": "MP-RE--018",
+      "name": "Mirrors",
+      "primary_image": "/storage/products/MP-RE--018/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-RE--018/01.webp",
+          "url": "/storage/products/MP-RE--018/01.webp",
+          "legacy_path": "/images/products/MP-RE--018/01.webp",
+          "alt_text": "Mirrors (MP-RE--018) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 8704
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-RE--018/02.webp",
+          "url": "/storage/products/MP-RE--018/02.webp",
+          "legacy_path": "/images/products/MP-RE--018/02.webp",
+          "alt_text": "Mirrors (MP-RE--018) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8522
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-RE--018/03.webp",
+          "url": "/storage/products/MP-RE--018/03.webp",
+          "legacy_path": "/images/products/MP-RE--018/03.webp",
+          "alt_text": "Mirrors (MP-RE--018) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7002
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-RE--018/04.webp",
+          "url": "/storage/products/MP-RE--018/04.webp",
+          "legacy_path": "/images/products/MP-RE--018/04.webp",
+          "alt_text": "Mirrors (MP-RE--018) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8324
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-RE--018/05.webp",
+          "url": "/storage/products/MP-RE--018/05.webp",
+          "legacy_path": "/images/products/MP-RE--018/05.webp",
+          "alt_text": "Mirrors (MP-RE--018) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5506
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-19",
+      "sku": "MP-ROL-019",
+      "name": "428H chain kit",
+      "primary_image": "/storage/products/MP-ROL-019/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-ROL-019/01.webp",
+          "url": "/storage/products/MP-ROL-019/01.webp",
+          "legacy_path": "/images/products/MP-ROL-019/01.webp",
+          "alt_text": "428H chain kit (MP-ROL-019) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 19126
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-ROL-019/02.webp",
+          "url": "/storage/products/MP-ROL-019/02.webp",
+          "legacy_path": "/images/products/MP-ROL-019/02.webp",
+          "alt_text": "428H chain kit (MP-ROL-019) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 15804
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-ROL-019/03.webp",
+          "url": "/storage/products/MP-ROL-019/03.webp",
+          "legacy_path": "/images/products/MP-ROL-019/03.webp",
+          "alt_text": "428H chain kit (MP-ROL-019) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12690
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-ROL-019/04.webp",
+          "url": "/storage/products/MP-ROL-019/04.webp",
+          "legacy_path": "/images/products/MP-ROL-019/04.webp",
+          "alt_text": "428H chain kit (MP-ROL-019) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 13122
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-ROL-019/05.webp",
+          "url": "/storage/products/MP-ROL-019/05.webp",
+          "legacy_path": "/images/products/MP-ROL-019/05.webp",
+          "alt_text": "428H chain kit (MP-ROL-019) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 17704
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-20",
+      "sku": "MP-MOT-020",
+      "name": "Brake fluid",
+      "primary_image": "/storage/products/MP-MOT-020/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-MOT-020/01.webp",
+          "url": "/storage/products/MP-MOT-020/01.webp",
+          "legacy_path": "/images/products/MP-MOT-020/01.webp",
+          "alt_text": "Brake fluid (MP-MOT-020) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 10626
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-MOT-020/02.webp",
+          "url": "/storage/products/MP-MOT-020/02.webp",
+          "legacy_path": "/images/products/MP-MOT-020/02.webp",
+          "alt_text": "Brake fluid (MP-MOT-020) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9772
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-MOT-020/03.webp",
+          "url": "/storage/products/MP-MOT-020/03.webp",
+          "legacy_path": "/images/products/MP-MOT-020/03.webp",
+          "alt_text": "Brake fluid (MP-MOT-020) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4446
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-MOT-020/04.webp",
+          "url": "/storage/products/MP-MOT-020/04.webp",
+          "legacy_path": "/images/products/MP-MOT-020/04.webp",
+          "alt_text": "Brake fluid (MP-MOT-020) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9198
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-MOT-020/05.webp",
+          "url": "/storage/products/MP-MOT-020/05.webp",
+          "legacy_path": "/images/products/MP-MOT-020/05.webp",
+          "alt_text": "Brake fluid (MP-MOT-020) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6744
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-21",
+      "sku": "MP-SKF-021",
+      "name": "Wheel bearings",
+      "primary_image": "/storage/products/MP-SKF-021/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-SKF-021/01.webp",
+          "url": "/storage/products/MP-SKF-021/01.webp",
+          "legacy_path": "/images/products/MP-SKF-021/01.webp",
+          "alt_text": "Wheel bearings (MP-SKF-021) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 10560
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-SKF-021/02.webp",
+          "url": "/storage/products/MP-SKF-021/02.webp",
+          "legacy_path": "/images/products/MP-SKF-021/02.webp",
+          "alt_text": "Wheel bearings (MP-SKF-021) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9858
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-SKF-021/03.webp",
+          "url": "/storage/products/MP-SKF-021/03.webp",
+          "legacy_path": "/images/products/MP-SKF-021/03.webp",
+          "alt_text": "Wheel bearings (MP-SKF-021) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4388
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-SKF-021/04.webp",
+          "url": "/storage/products/MP-SKF-021/04.webp",
+          "legacy_path": "/images/products/MP-SKF-021/04.webp",
+          "alt_text": "Wheel bearings (MP-SKF-021) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9864
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-SKF-021/05.webp",
+          "url": "/storage/products/MP-SKF-021/05.webp",
+          "legacy_path": "/images/products/MP-SKF-021/05.webp",
+          "alt_text": "Wheel bearings (MP-SKF-021) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 10176
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-22",
+      "sku": "MP-NGK-022",
+      "name": "LMAR8A-9 plug",
+      "primary_image": "/storage/products/MP-NGK-022/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-NGK-022/01.webp",
+          "url": "/storage/products/MP-NGK-022/01.webp",
+          "legacy_path": "/images/products/MP-NGK-022/01.webp",
+          "alt_text": "LMAR8A-9 plug (MP-NGK-022) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 5788
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-NGK-022/02.webp",
+          "url": "/storage/products/MP-NGK-022/02.webp",
+          "legacy_path": "/images/products/MP-NGK-022/02.webp",
+          "alt_text": "LMAR8A-9 plug (MP-NGK-022) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7524
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-NGK-022/03.webp",
+          "url": "/storage/products/MP-NGK-022/03.webp",
+          "legacy_path": "/images/products/MP-NGK-022/03.webp",
+          "alt_text": "LMAR8A-9 plug (MP-NGK-022) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7034
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-NGK-022/04.webp",
+          "url": "/storage/products/MP-NGK-022/04.webp",
+          "legacy_path": "/images/products/MP-NGK-022/04.webp",
+          "alt_text": "LMAR8A-9 plug (MP-NGK-022) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8586
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-NGK-022/05.webp",
+          "url": "/storage/products/MP-NGK-022/05.webp",
+          "legacy_path": "/images/products/MP-NGK-022/05.webp",
+          "alt_text": "LMAR8A-9 plug (MP-NGK-022) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5702
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-23",
+      "sku": "MP-BRE-023",
+      "name": "Brake rotor Series 2",
+      "primary_image": "/storage/products/MP-BRE-023/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BRE-023/01.webp",
+          "url": "/storage/products/MP-BRE-023/01.webp",
+          "legacy_path": "/images/products/MP-BRE-023/01.webp",
+          "alt_text": "Brake rotor Series 2 (MP-BRE-023) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 17568
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BRE-023/02.webp",
+          "url": "/storage/products/MP-BRE-023/02.webp",
+          "legacy_path": "/images/products/MP-BRE-023/02.webp",
+          "alt_text": "Brake rotor Series 2 (MP-BRE-023) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 14426
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BRE-023/03.webp",
+          "url": "/storage/products/MP-BRE-023/03.webp",
+          "legacy_path": "/images/products/MP-BRE-023/03.webp",
+          "alt_text": "Brake rotor Series 2 (MP-BRE-023) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3842
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BRE-023/04.webp",
+          "url": "/storage/products/MP-BRE-023/04.webp",
+          "legacy_path": "/images/products/MP-BRE-023/04.webp",
+          "alt_text": "Brake rotor Series 2 (MP-BRE-023) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12918
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BRE-023/05.webp",
+          "url": "/storage/products/MP-BRE-023/05.webp",
+          "legacy_path": "/images/products/MP-BRE-023/05.webp",
+          "alt_text": "Brake rotor Series 2 (MP-BRE-023) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 17224
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-24",
+      "sku": "MP-MOT-024",
+      "name": "Chain lube Series 2",
+      "primary_image": "/storage/products/MP-MOT-024/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-MOT-024/01.webp",
+          "url": "/storage/products/MP-MOT-024/01.webp",
+          "legacy_path": "/images/products/MP-MOT-024/01.webp",
+          "alt_text": "Chain lube Series 2 (MP-MOT-024) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7706
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-MOT-024/02.webp",
+          "url": "/storage/products/MP-MOT-024/02.webp",
+          "legacy_path": "/images/products/MP-MOT-024/02.webp",
+          "alt_text": "Chain lube Series 2 (MP-MOT-024) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7312
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-MOT-024/03.webp",
+          "url": "/storage/products/MP-MOT-024/03.webp",
+          "legacy_path": "/images/products/MP-MOT-024/03.webp",
+          "alt_text": "Chain lube Series 2 (MP-MOT-024) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5338
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-MOT-024/04.webp",
+          "url": "/storage/products/MP-MOT-024/04.webp",
+          "legacy_path": "/images/products/MP-MOT-024/04.webp",
+          "alt_text": "Chain lube Series 2 (MP-MOT-024) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7988
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-MOT-024/05.webp",
+          "url": "/storage/products/MP-MOT-024/05.webp",
+          "legacy_path": "/images/products/MP-MOT-024/05.webp",
+          "alt_text": "Chain lube Series 2 (MP-MOT-024) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6340
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-25",
+      "sku": "MP-RE--025",
+      "name": "Crash guard Series 2",
+      "primary_image": "/storage/products/MP-RE--025/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-RE--025/01.webp",
+          "url": "/storage/products/MP-RE--025/01.webp",
+          "legacy_path": "/images/products/MP-RE--025/01.webp",
+          "alt_text": "Crash guard Series 2 (MP-RE--025) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7062
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-RE--025/02.webp",
+          "url": "/storage/products/MP-RE--025/02.webp",
+          "legacy_path": "/images/products/MP-RE--025/02.webp",
+          "alt_text": "Crash guard Series 2 (MP-RE--025) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6648
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-RE--025/03.webp",
+          "url": "/storage/products/MP-RE--025/03.webp",
+          "legacy_path": "/images/products/MP-RE--025/03.webp",
+          "alt_text": "Crash guard Series 2 (MP-RE--025) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5232
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-RE--025/04.webp",
+          "url": "/storage/products/MP-RE--025/04.webp",
+          "legacy_path": "/images/products/MP-RE--025/04.webp",
+          "alt_text": "Crash guard Series 2 (MP-RE--025) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6986
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-RE--025/05.webp",
+          "url": "/storage/products/MP-RE--025/05.webp",
+          "legacy_path": "/images/products/MP-RE--025/05.webp",
+          "alt_text": "Crash guard Series 2 (MP-RE--025) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5066
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-26",
+      "sku": "MP-KTM-026",
+      "name": "Fork seals Series 2",
+      "primary_image": "/storage/products/MP-KTM-026/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-KTM-026/01.webp",
+          "url": "/storage/products/MP-KTM-026/01.webp",
+          "legacy_path": "/images/products/MP-KTM-026/01.webp",
+          "alt_text": "Fork seals Series 2 (MP-KTM-026) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 8236
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-KTM-026/02.webp",
+          "url": "/storage/products/MP-KTM-026/02.webp",
+          "legacy_path": "/images/products/MP-KTM-026/02.webp",
+          "alt_text": "Fork seals Series 2 (MP-KTM-026) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8064
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-KTM-026/03.webp",
+          "url": "/storage/products/MP-KTM-026/03.webp",
+          "legacy_path": "/images/products/MP-KTM-026/03.webp",
+          "alt_text": "Fork seals Series 2 (MP-KTM-026) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3330
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-KTM-026/04.webp",
+          "url": "/storage/products/MP-KTM-026/04.webp",
+          "legacy_path": "/images/products/MP-KTM-026/04.webp",
+          "alt_text": "Fork seals Series 2 (MP-KTM-026) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7936
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-KTM-026/05.webp",
+          "url": "/storage/products/MP-KTM-026/05.webp",
+          "legacy_path": "/images/products/MP-KTM-026/05.webp",
+          "alt_text": "Fork seals Series 2 (MP-KTM-026) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7464
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-27",
+      "sku": "MP-BOS-027",
+      "name": "Headlight Series 2",
+      "primary_image": "/storage/products/MP-BOS-027/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BOS-027/01.webp",
+          "url": "/storage/products/MP-BOS-027/01.webp",
+          "legacy_path": "/images/products/MP-BOS-027/01.webp",
+          "alt_text": "Headlight Series 2 (MP-BOS-027) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 15626
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BOS-027/02.webp",
+          "url": "/storage/products/MP-BOS-027/02.webp",
+          "legacy_path": "/images/products/MP-BOS-027/02.webp",
+          "alt_text": "Headlight Series 2 (MP-BOS-027) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12536
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BOS-027/03.webp",
+          "url": "/storage/products/MP-BOS-027/03.webp",
+          "legacy_path": "/images/products/MP-BOS-027/03.webp",
+          "alt_text": "Headlight Series 2 (MP-BOS-027) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6330
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BOS-027/04.webp",
+          "url": "/storage/products/MP-BOS-027/04.webp",
+          "legacy_path": "/images/products/MP-BOS-027/04.webp",
+          "alt_text": "Headlight Series 2 (MP-BOS-027) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11930
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BOS-027/05.webp",
+          "url": "/storage/products/MP-BOS-027/05.webp",
+          "legacy_path": "/images/products/MP-BOS-027/05.webp",
+          "alt_text": "Headlight Series 2 (MP-BOS-027) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8314
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-28",
+      "sku": "MP-RE--028",
+      "name": "Mirrors Series 2",
+      "primary_image": "/storage/products/MP-RE--028/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-RE--028/01.webp",
+          "url": "/storage/products/MP-RE--028/01.webp",
+          "legacy_path": "/images/products/MP-RE--028/01.webp",
+          "alt_text": "Mirrors Series 2 (MP-RE--028) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 6948
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-RE--028/02.webp",
+          "url": "/storage/products/MP-RE--028/02.webp",
+          "legacy_path": "/images/products/MP-RE--028/02.webp",
+          "alt_text": "Mirrors Series 2 (MP-RE--028) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7868
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-RE--028/03.webp",
+          "url": "/storage/products/MP-RE--028/03.webp",
+          "legacy_path": "/images/products/MP-RE--028/03.webp",
+          "alt_text": "Mirrors Series 2 (MP-RE--028) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4070
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-RE--028/04.webp",
+          "url": "/storage/products/MP-RE--028/04.webp",
+          "legacy_path": "/images/products/MP-RE--028/04.webp",
+          "alt_text": "Mirrors Series 2 (MP-RE--028) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6932
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-RE--028/05.webp",
+          "url": "/storage/products/MP-RE--028/05.webp",
+          "legacy_path": "/images/products/MP-RE--028/05.webp",
+          "alt_text": "Mirrors Series 2 (MP-RE--028) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4042
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-29",
+      "sku": "MP-ROL-029",
+      "name": "428H chain kit Series 2",
+      "primary_image": "/storage/products/MP-ROL-029/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-ROL-029/01.webp",
+          "url": "/storage/products/MP-ROL-029/01.webp",
+          "legacy_path": "/images/products/MP-ROL-029/01.webp",
+          "alt_text": "428H chain kit Series 2 (MP-ROL-029) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 16544
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-ROL-029/02.webp",
+          "url": "/storage/products/MP-ROL-029/02.webp",
+          "legacy_path": "/images/products/MP-ROL-029/02.webp",
+          "alt_text": "428H chain kit Series 2 (MP-ROL-029) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 15078
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-ROL-029/03.webp",
+          "url": "/storage/products/MP-ROL-029/03.webp",
+          "legacy_path": "/images/products/MP-ROL-029/03.webp",
+          "alt_text": "428H chain kit Series 2 (MP-ROL-029) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5616
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-ROL-029/04.webp",
+          "url": "/storage/products/MP-ROL-029/04.webp",
+          "legacy_path": "/images/products/MP-ROL-029/04.webp",
+          "alt_text": "428H chain kit Series 2 (MP-ROL-029) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12742
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-ROL-029/05.webp",
+          "url": "/storage/products/MP-ROL-029/05.webp",
+          "legacy_path": "/images/products/MP-ROL-029/05.webp",
+          "alt_text": "428H chain kit Series 2 (MP-ROL-029) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 15924
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-30",
+      "sku": "MP-MOT-030",
+      "name": "Brake fluid Series 2",
+      "primary_image": "/storage/products/MP-MOT-030/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-MOT-030/01.webp",
+          "url": "/storage/products/MP-MOT-030/01.webp",
+          "legacy_path": "/images/products/MP-MOT-030/01.webp",
+          "alt_text": "Brake fluid Series 2 (MP-MOT-030) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 10344
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-MOT-030/02.webp",
+          "url": "/storage/products/MP-MOT-030/02.webp",
+          "legacy_path": "/images/products/MP-MOT-030/02.webp",
+          "alt_text": "Brake fluid Series 2 (MP-MOT-030) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9754
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-MOT-030/03.webp",
+          "url": "/storage/products/MP-MOT-030/03.webp",
+          "legacy_path": "/images/products/MP-MOT-030/03.webp",
+          "alt_text": "Brake fluid Series 2 (MP-MOT-030) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3544
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-MOT-030/04.webp",
+          "url": "/storage/products/MP-MOT-030/04.webp",
+          "legacy_path": "/images/products/MP-MOT-030/04.webp",
+          "alt_text": "Brake fluid Series 2 (MP-MOT-030) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9186
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-MOT-030/05.webp",
+          "url": "/storage/products/MP-MOT-030/05.webp",
+          "legacy_path": "/images/products/MP-MOT-030/05.webp",
+          "alt_text": "Brake fluid Series 2 (MP-MOT-030) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5416
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-31",
+      "sku": "MP-SKF-031",
+      "name": "Wheel bearings Series 2",
+      "primary_image": "/storage/products/MP-SKF-031/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-SKF-031/01.webp",
+          "url": "/storage/products/MP-SKF-031/01.webp",
+          "legacy_path": "/images/products/MP-SKF-031/01.webp",
+          "alt_text": "Wheel bearings Series 2 (MP-SKF-031) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 10446
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-SKF-031/02.webp",
+          "url": "/storage/products/MP-SKF-031/02.webp",
+          "legacy_path": "/images/products/MP-SKF-031/02.webp",
+          "alt_text": "Wheel bearings Series 2 (MP-SKF-031) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8790
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-SKF-031/03.webp",
+          "url": "/storage/products/MP-SKF-031/03.webp",
+          "legacy_path": "/images/products/MP-SKF-031/03.webp",
+          "alt_text": "Wheel bearings Series 2 (MP-SKF-031) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 2726
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-SKF-031/04.webp",
+          "url": "/storage/products/MP-SKF-031/04.webp",
+          "legacy_path": "/images/products/MP-SKF-031/04.webp",
+          "alt_text": "Wheel bearings Series 2 (MP-SKF-031) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8522
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-SKF-031/05.webp",
+          "url": "/storage/products/MP-SKF-031/05.webp",
+          "legacy_path": "/images/products/MP-SKF-031/05.webp",
+          "alt_text": "Wheel bearings Series 2 (MP-SKF-031) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3192
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-32",
+      "sku": "MP-NGK-032",
+      "name": "LMAR8A-9 plug Series 2",
+      "primary_image": "/storage/products/MP-NGK-032/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-NGK-032/01.webp",
+          "url": "/storage/products/MP-NGK-032/01.webp",
+          "legacy_path": "/images/products/MP-NGK-032/01.webp",
+          "alt_text": "LMAR8A-9 plug Series 2 (MP-NGK-032) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 5106
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-NGK-032/02.webp",
+          "url": "/storage/products/MP-NGK-032/02.webp",
+          "legacy_path": "/images/products/MP-NGK-032/02.webp",
+          "alt_text": "LMAR8A-9 plug Series 2 (MP-NGK-032) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5852
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-NGK-032/03.webp",
+          "url": "/storage/products/MP-NGK-032/03.webp",
+          "legacy_path": "/images/products/MP-NGK-032/03.webp",
+          "alt_text": "LMAR8A-9 plug Series 2 (MP-NGK-032) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5744
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-NGK-032/04.webp",
+          "url": "/storage/products/MP-NGK-032/04.webp",
+          "legacy_path": "/images/products/MP-NGK-032/04.webp",
+          "alt_text": "LMAR8A-9 plug Series 2 (MP-NGK-032) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6688
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-NGK-032/05.webp",
+          "url": "/storage/products/MP-NGK-032/05.webp",
+          "legacy_path": "/images/products/MP-NGK-032/05.webp",
+          "alt_text": "LMAR8A-9 plug Series 2 (MP-NGK-032) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4776
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-33",
+      "sku": "MP-BRE-033",
+      "name": "Brake rotor Series 3",
+      "primary_image": "/storage/products/MP-BRE-033/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BRE-033/01.webp",
+          "url": "/storage/products/MP-BRE-033/01.webp",
+          "legacy_path": "/images/products/MP-BRE-033/01.webp",
+          "alt_text": "Brake rotor Series 3 (MP-BRE-033) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 14810
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BRE-033/02.webp",
+          "url": "/storage/products/MP-BRE-033/02.webp",
+          "legacy_path": "/images/products/MP-BRE-033/02.webp",
+          "alt_text": "Brake rotor Series 3 (MP-BRE-033) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 13424
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BRE-033/03.webp",
+          "url": "/storage/products/MP-BRE-033/03.webp",
+          "legacy_path": "/images/products/MP-BRE-033/03.webp",
+          "alt_text": "Brake rotor Series 3 (MP-BRE-033) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3062
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BRE-033/04.webp",
+          "url": "/storage/products/MP-BRE-033/04.webp",
+          "legacy_path": "/images/products/MP-BRE-033/04.webp",
+          "alt_text": "Brake rotor Series 3 (MP-BRE-033) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12784
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BRE-033/05.webp",
+          "url": "/storage/products/MP-BRE-033/05.webp",
+          "legacy_path": "/images/products/MP-BRE-033/05.webp",
+          "alt_text": "Brake rotor Series 3 (MP-BRE-033) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3362
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-34",
+      "sku": "MP-MOT-034",
+      "name": "Chain lube Series 3",
+      "primary_image": "/storage/products/MP-MOT-034/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-MOT-034/01.webp",
+          "url": "/storage/products/MP-MOT-034/01.webp",
+          "legacy_path": "/images/products/MP-MOT-034/01.webp",
+          "alt_text": "Chain lube Series 3 (MP-MOT-034) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7482
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-MOT-034/02.webp",
+          "url": "/storage/products/MP-MOT-034/02.webp",
+          "legacy_path": "/images/products/MP-MOT-034/02.webp",
+          "alt_text": "Chain lube Series 3 (MP-MOT-034) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6976
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-MOT-034/03.webp",
+          "url": "/storage/products/MP-MOT-034/03.webp",
+          "legacy_path": "/images/products/MP-MOT-034/03.webp",
+          "alt_text": "Chain lube Series 3 (MP-MOT-034) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4392
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-MOT-034/04.webp",
+          "url": "/storage/products/MP-MOT-034/04.webp",
+          "legacy_path": "/images/products/MP-MOT-034/04.webp",
+          "alt_text": "Chain lube Series 3 (MP-MOT-034) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7384
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-MOT-034/05.webp",
+          "url": "/storage/products/MP-MOT-034/05.webp",
+          "legacy_path": "/images/products/MP-MOT-034/05.webp",
+          "alt_text": "Chain lube Series 3 (MP-MOT-034) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3422
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-35",
+      "sku": "MP-RE--035",
+      "name": "Crash guard Series 3",
+      "primary_image": "/storage/products/MP-RE--035/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-RE--035/01.webp",
+          "url": "/storage/products/MP-RE--035/01.webp",
+          "legacy_path": "/images/products/MP-RE--035/01.webp",
+          "alt_text": "Crash guard Series 3 (MP-RE--035) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 6302
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-RE--035/02.webp",
+          "url": "/storage/products/MP-RE--035/02.webp",
+          "legacy_path": "/images/products/MP-RE--035/02.webp",
+          "alt_text": "Crash guard Series 3 (MP-RE--035) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7662
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-RE--035/03.webp",
+          "url": "/storage/products/MP-RE--035/03.webp",
+          "legacy_path": "/images/products/MP-RE--035/03.webp",
+          "alt_text": "Crash guard Series 3 (MP-RE--035) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5908
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-RE--035/04.webp",
+          "url": "/storage/products/MP-RE--035/04.webp",
+          "legacy_path": "/images/products/MP-RE--035/04.webp",
+          "alt_text": "Crash guard Series 3 (MP-RE--035) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7532
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-RE--035/05.webp",
+          "url": "/storage/products/MP-RE--035/05.webp",
+          "legacy_path": "/images/products/MP-RE--035/05.webp",
+          "alt_text": "Crash guard Series 3 (MP-RE--035) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5324
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-36",
+      "sku": "MP-KTM-036",
+      "name": "Fork seals Series 3",
+      "primary_image": "/storage/products/MP-KTM-036/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-KTM-036/01.webp",
+          "url": "/storage/products/MP-KTM-036/01.webp",
+          "legacy_path": "/images/products/MP-KTM-036/01.webp",
+          "alt_text": "Fork seals Series 3 (MP-KTM-036) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7684
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-KTM-036/02.webp",
+          "url": "/storage/products/MP-KTM-036/02.webp",
+          "legacy_path": "/images/products/MP-KTM-036/02.webp",
+          "alt_text": "Fork seals Series 3 (MP-KTM-036) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7928
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-KTM-036/03.webp",
+          "url": "/storage/products/MP-KTM-036/03.webp",
+          "legacy_path": "/images/products/MP-KTM-036/03.webp",
+          "alt_text": "Fork seals Series 3 (MP-KTM-036) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3158
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-KTM-036/04.webp",
+          "url": "/storage/products/MP-KTM-036/04.webp",
+          "legacy_path": "/images/products/MP-KTM-036/04.webp",
+          "alt_text": "Fork seals Series 3 (MP-KTM-036) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8046
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-KTM-036/05.webp",
+          "url": "/storage/products/MP-KTM-036/05.webp",
+          "legacy_path": "/images/products/MP-KTM-036/05.webp",
+          "alt_text": "Fork seals Series 3 (MP-KTM-036) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7344
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-37",
+      "sku": "MP-BOS-037",
+      "name": "Headlight Series 3",
+      "primary_image": "/storage/products/MP-BOS-037/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BOS-037/01.webp",
+          "url": "/storage/products/MP-BOS-037/01.webp",
+          "legacy_path": "/images/products/MP-BOS-037/01.webp",
+          "alt_text": "Headlight Series 3 (MP-BOS-037) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 14510
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BOS-037/02.webp",
+          "url": "/storage/products/MP-BOS-037/02.webp",
+          "legacy_path": "/images/products/MP-BOS-037/02.webp",
+          "alt_text": "Headlight Series 3 (MP-BOS-037) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12210
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BOS-037/03.webp",
+          "url": "/storage/products/MP-BOS-037/03.webp",
+          "legacy_path": "/images/products/MP-BOS-037/03.webp",
+          "alt_text": "Headlight Series 3 (MP-BOS-037) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6754
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BOS-037/04.webp",
+          "url": "/storage/products/MP-BOS-037/04.webp",
+          "legacy_path": "/images/products/MP-BOS-037/04.webp",
+          "alt_text": "Headlight Series 3 (MP-BOS-037) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9276
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BOS-037/05.webp",
+          "url": "/storage/products/MP-BOS-037/05.webp",
+          "legacy_path": "/images/products/MP-BOS-037/05.webp",
+          "alt_text": "Headlight Series 3 (MP-BOS-037) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7900
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-38",
+      "sku": "MP-RE--038",
+      "name": "Mirrors Series 3",
+      "primary_image": "/storage/products/MP-RE--038/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-RE--038/01.webp",
+          "url": "/storage/products/MP-RE--038/01.webp",
+          "legacy_path": "/images/products/MP-RE--038/01.webp",
+          "alt_text": "Mirrors Series 3 (MP-RE--038) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 6466
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-RE--038/02.webp",
+          "url": "/storage/products/MP-RE--038/02.webp",
+          "legacy_path": "/images/products/MP-RE--038/02.webp",
+          "alt_text": "Mirrors Series 3 (MP-RE--038) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6998
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-RE--038/03.webp",
+          "url": "/storage/products/MP-RE--038/03.webp",
+          "legacy_path": "/images/products/MP-RE--038/03.webp",
+          "alt_text": "Mirrors Series 3 (MP-RE--038) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4280
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-RE--038/04.webp",
+          "url": "/storage/products/MP-RE--038/04.webp",
+          "legacy_path": "/images/products/MP-RE--038/04.webp",
+          "alt_text": "Mirrors Series 3 (MP-RE--038) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7028
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-RE--038/05.webp",
+          "url": "/storage/products/MP-RE--038/05.webp",
+          "legacy_path": "/images/products/MP-RE--038/05.webp",
+          "alt_text": "Mirrors Series 3 (MP-RE--038) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4464
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-39",
+      "sku": "MP-ROL-039",
+      "name": "428H chain kit Series 3",
+      "primary_image": "/storage/products/MP-ROL-039/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-ROL-039/01.webp",
+          "url": "/storage/products/MP-ROL-039/01.webp",
+          "legacy_path": "/images/products/MP-ROL-039/01.webp",
+          "alt_text": "428H chain kit Series 3 (MP-ROL-039) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 14982
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-ROL-039/02.webp",
+          "url": "/storage/products/MP-ROL-039/02.webp",
+          "legacy_path": "/images/products/MP-ROL-039/02.webp",
+          "alt_text": "428H chain kit Series 3 (MP-ROL-039) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12730
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-ROL-039/03.webp",
+          "url": "/storage/products/MP-ROL-039/03.webp",
+          "legacy_path": "/images/products/MP-ROL-039/03.webp",
+          "alt_text": "428H chain kit Series 3 (MP-ROL-039) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9622
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-ROL-039/04.webp",
+          "url": "/storage/products/MP-ROL-039/04.webp",
+          "legacy_path": "/images/products/MP-ROL-039/04.webp",
+          "alt_text": "428H chain kit Series 3 (MP-ROL-039) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 11578
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-ROL-039/05.webp",
+          "url": "/storage/products/MP-ROL-039/05.webp",
+          "legacy_path": "/images/products/MP-ROL-039/05.webp",
+          "alt_text": "428H chain kit Series 3 (MP-ROL-039) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 15268
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-40",
+      "sku": "MP-MOT-040",
+      "name": "Brake fluid Series 3",
+      "primary_image": "/storage/products/MP-MOT-040/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-MOT-040/01.webp",
+          "url": "/storage/products/MP-MOT-040/01.webp",
+          "legacy_path": "/images/products/MP-MOT-040/01.webp",
+          "alt_text": "Brake fluid Series 3 (MP-MOT-040) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 11360
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-MOT-040/02.webp",
+          "url": "/storage/products/MP-MOT-040/02.webp",
+          "legacy_path": "/images/products/MP-MOT-040/02.webp",
+          "alt_text": "Brake fluid Series 3 (MP-MOT-040) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9852
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-MOT-040/03.webp",
+          "url": "/storage/products/MP-MOT-040/03.webp",
+          "legacy_path": "/images/products/MP-MOT-040/03.webp",
+          "alt_text": "Brake fluid Series 3 (MP-MOT-040) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3840
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-MOT-040/04.webp",
+          "url": "/storage/products/MP-MOT-040/04.webp",
+          "legacy_path": "/images/products/MP-MOT-040/04.webp",
+          "alt_text": "Brake fluid Series 3 (MP-MOT-040) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9468
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-MOT-040/05.webp",
+          "url": "/storage/products/MP-MOT-040/05.webp",
+          "legacy_path": "/images/products/MP-MOT-040/05.webp",
+          "alt_text": "Brake fluid Series 3 (MP-MOT-040) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4802
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-41",
+      "sku": "MP-SKF-041",
+      "name": "Wheel bearings Series 3",
+      "primary_image": "/storage/products/MP-SKF-041/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-SKF-041/01.webp",
+          "url": "/storage/products/MP-SKF-041/01.webp",
+          "legacy_path": "/images/products/MP-SKF-041/01.webp",
+          "alt_text": "Wheel bearings Series 3 (MP-SKF-041) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 9974
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-SKF-041/02.webp",
+          "url": "/storage/products/MP-SKF-041/02.webp",
+          "legacy_path": "/images/products/MP-SKF-041/02.webp",
+          "alt_text": "Wheel bearings Series 3 (MP-SKF-041) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8978
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-SKF-041/03.webp",
+          "url": "/storage/products/MP-SKF-041/03.webp",
+          "legacy_path": "/images/products/MP-SKF-041/03.webp",
+          "alt_text": "Wheel bearings Series 3 (MP-SKF-041) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 2666
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-SKF-041/04.webp",
+          "url": "/storage/products/MP-SKF-041/04.webp",
+          "legacy_path": "/images/products/MP-SKF-041/04.webp",
+          "alt_text": "Wheel bearings Series 3 (MP-SKF-041) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9306
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-SKF-041/05.webp",
+          "url": "/storage/products/MP-SKF-041/05.webp",
+          "legacy_path": "/images/products/MP-SKF-041/05.webp",
+          "alt_text": "Wheel bearings Series 3 (MP-SKF-041) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3742
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-42",
+      "sku": "MP-NGK-042",
+      "name": "LMAR8A-9 plug Series 3",
+      "primary_image": "/storage/products/MP-NGK-042/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-NGK-042/01.webp",
+          "url": "/storage/products/MP-NGK-042/01.webp",
+          "legacy_path": "/images/products/MP-NGK-042/01.webp",
+          "alt_text": "LMAR8A-9 plug Series 3 (MP-NGK-042) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 5772
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-NGK-042/02.webp",
+          "url": "/storage/products/MP-NGK-042/02.webp",
+          "legacy_path": "/images/products/MP-NGK-042/02.webp",
+          "alt_text": "LMAR8A-9 plug Series 3 (MP-NGK-042) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7094
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-NGK-042/03.webp",
+          "url": "/storage/products/MP-NGK-042/03.webp",
+          "legacy_path": "/images/products/MP-NGK-042/03.webp",
+          "alt_text": "LMAR8A-9 plug Series 3 (MP-NGK-042) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5780
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-NGK-042/04.webp",
+          "url": "/storage/products/MP-NGK-042/04.webp",
+          "legacy_path": "/images/products/MP-NGK-042/04.webp",
+          "alt_text": "LMAR8A-9 plug Series 3 (MP-NGK-042) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7608
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-NGK-042/05.webp",
+          "url": "/storage/products/MP-NGK-042/05.webp",
+          "legacy_path": "/images/products/MP-NGK-042/05.webp",
+          "alt_text": "LMAR8A-9 plug Series 3 (MP-NGK-042) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4246
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-43",
+      "sku": "MP-BRE-043",
+      "name": "Brake rotor Series 4",
+      "primary_image": "/storage/products/MP-BRE-043/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BRE-043/01.webp",
+          "url": "/storage/products/MP-BRE-043/01.webp",
+          "legacy_path": "/images/products/MP-BRE-043/01.webp",
+          "alt_text": "Brake rotor Series 4 (MP-BRE-043) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 14790
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BRE-043/02.webp",
+          "url": "/storage/products/MP-BRE-043/02.webp",
+          "legacy_path": "/images/products/MP-BRE-043/02.webp",
+          "alt_text": "Brake rotor Series 4 (MP-BRE-043) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12392
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BRE-043/03.webp",
+          "url": "/storage/products/MP-BRE-043/03.webp",
+          "legacy_path": "/images/products/MP-BRE-043/03.webp",
+          "alt_text": "Brake rotor Series 4 (MP-BRE-043) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3522
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BRE-043/04.webp",
+          "url": "/storage/products/MP-BRE-043/04.webp",
+          "legacy_path": "/images/products/MP-BRE-043/04.webp",
+          "alt_text": "Brake rotor Series 4 (MP-BRE-043) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12594
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BRE-043/05.webp",
+          "url": "/storage/products/MP-BRE-043/05.webp",
+          "legacy_path": "/images/products/MP-BRE-043/05.webp",
+          "alt_text": "Brake rotor Series 4 (MP-BRE-043) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 15274
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-44",
+      "sku": "MP-MOT-044",
+      "name": "Chain lube Series 4",
+      "primary_image": "/storage/products/MP-MOT-044/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-MOT-044/01.webp",
+          "url": "/storage/products/MP-MOT-044/01.webp",
+          "legacy_path": "/images/products/MP-MOT-044/01.webp",
+          "alt_text": "Chain lube Series 4 (MP-MOT-044) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 8074
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-MOT-044/02.webp",
+          "url": "/storage/products/MP-MOT-044/02.webp",
+          "legacy_path": "/images/products/MP-MOT-044/02.webp",
+          "alt_text": "Chain lube Series 4 (MP-MOT-044) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8032
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-MOT-044/03.webp",
+          "url": "/storage/products/MP-MOT-044/03.webp",
+          "legacy_path": "/images/products/MP-MOT-044/03.webp",
+          "alt_text": "Chain lube Series 4 (MP-MOT-044) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4164
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-MOT-044/04.webp",
+          "url": "/storage/products/MP-MOT-044/04.webp",
+          "legacy_path": "/images/products/MP-MOT-044/04.webp",
+          "alt_text": "Chain lube Series 4 (MP-MOT-044) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8186
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-MOT-044/05.webp",
+          "url": "/storage/products/MP-MOT-044/05.webp",
+          "legacy_path": "/images/products/MP-MOT-044/05.webp",
+          "alt_text": "Chain lube Series 4 (MP-MOT-044) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4152
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-45",
+      "sku": "MP-RE--045",
+      "name": "Crash guard Series 4",
+      "primary_image": "/storage/products/MP-RE--045/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-RE--045/01.webp",
+          "url": "/storage/products/MP-RE--045/01.webp",
+          "legacy_path": "/images/products/MP-RE--045/01.webp",
+          "alt_text": "Crash guard Series 4 (MP-RE--045) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7432
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-RE--045/02.webp",
+          "url": "/storage/products/MP-RE--045/02.webp",
+          "legacy_path": "/images/products/MP-RE--045/02.webp",
+          "alt_text": "Crash guard Series 4 (MP-RE--045) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7224
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-RE--045/03.webp",
+          "url": "/storage/products/MP-RE--045/03.webp",
+          "legacy_path": "/images/products/MP-RE--045/03.webp",
+          "alt_text": "Crash guard Series 4 (MP-RE--045) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4902
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-RE--045/04.webp",
+          "url": "/storage/products/MP-RE--045/04.webp",
+          "legacy_path": "/images/products/MP-RE--045/04.webp",
+          "alt_text": "Crash guard Series 4 (MP-RE--045) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7914
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-RE--045/05.webp",
+          "url": "/storage/products/MP-RE--045/05.webp",
+          "legacy_path": "/images/products/MP-RE--045/05.webp",
+          "alt_text": "Crash guard Series 4 (MP-RE--045) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5290
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-46",
+      "sku": "MP-KTM-046",
+      "name": "Fork seals Series 4",
+      "primary_image": "/storage/products/MP-KTM-046/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-KTM-046/01.webp",
+          "url": "/storage/products/MP-KTM-046/01.webp",
+          "legacy_path": "/images/products/MP-KTM-046/01.webp",
+          "alt_text": "Fork seals Series 4 (MP-KTM-046) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 8004
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-KTM-046/02.webp",
+          "url": "/storage/products/MP-KTM-046/02.webp",
+          "legacy_path": "/images/products/MP-KTM-046/02.webp",
+          "alt_text": "Fork seals Series 4 (MP-KTM-046) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9232
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-KTM-046/03.webp",
+          "url": "/storage/products/MP-KTM-046/03.webp",
+          "legacy_path": "/images/products/MP-KTM-046/03.webp",
+          "alt_text": "Fork seals Series 4 (MP-KTM-046) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3280
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-KTM-046/04.webp",
+          "url": "/storage/products/MP-KTM-046/04.webp",
+          "legacy_path": "/images/products/MP-KTM-046/04.webp",
+          "alt_text": "Fork seals Series 4 (MP-KTM-046) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8900
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-KTM-046/05.webp",
+          "url": "/storage/products/MP-KTM-046/05.webp",
+          "legacy_path": "/images/products/MP-KTM-046/05.webp",
+          "alt_text": "Fork seals Series 4 (MP-KTM-046) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7824
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-47",
+      "sku": "MP-BOS-047",
+      "name": "Headlight Series 4",
+      "primary_image": "/storage/products/MP-BOS-047/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-BOS-047/01.webp",
+          "url": "/storage/products/MP-BOS-047/01.webp",
+          "legacy_path": "/images/products/MP-BOS-047/01.webp",
+          "alt_text": "Headlight Series 4 (MP-BOS-047) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 17254
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-BOS-047/02.webp",
+          "url": "/storage/products/MP-BOS-047/02.webp",
+          "legacy_path": "/images/products/MP-BOS-047/02.webp",
+          "alt_text": "Headlight Series 4 (MP-BOS-047) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 14234
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-BOS-047/03.webp",
+          "url": "/storage/products/MP-BOS-047/03.webp",
+          "legacy_path": "/images/products/MP-BOS-047/03.webp",
+          "alt_text": "Headlight Series 4 (MP-BOS-047) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7746
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-BOS-047/04.webp",
+          "url": "/storage/products/MP-BOS-047/04.webp",
+          "legacy_path": "/images/products/MP-BOS-047/04.webp",
+          "alt_text": "Headlight Series 4 (MP-BOS-047) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 12748
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-BOS-047/05.webp",
+          "url": "/storage/products/MP-BOS-047/05.webp",
+          "legacy_path": "/images/products/MP-BOS-047/05.webp",
+          "alt_text": "Headlight Series 4 (MP-BOS-047) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8034
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-48",
+      "sku": "MP-RE--048",
+      "name": "Mirrors Series 4",
+      "primary_image": "/storage/products/MP-RE--048/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-RE--048/01.webp",
+          "url": "/storage/products/MP-RE--048/01.webp",
+          "legacy_path": "/images/products/MP-RE--048/01.webp",
+          "alt_text": "Mirrors Series 4 (MP-RE--048) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 7338
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-RE--048/02.webp",
+          "url": "/storage/products/MP-RE--048/02.webp",
+          "legacy_path": "/images/products/MP-RE--048/02.webp",
+          "alt_text": "Mirrors Series 4 (MP-RE--048) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7910
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-RE--048/03.webp",
+          "url": "/storage/products/MP-RE--048/03.webp",
+          "legacy_path": "/images/products/MP-RE--048/03.webp",
+          "alt_text": "Mirrors Series 4 (MP-RE--048) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3562
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-RE--048/04.webp",
+          "url": "/storage/products/MP-RE--048/04.webp",
+          "legacy_path": "/images/products/MP-RE--048/04.webp",
+          "alt_text": "Mirrors Series 4 (MP-RE--048) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7570
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-RE--048/05.webp",
+          "url": "/storage/products/MP-RE--048/05.webp",
+          "legacy_path": "/images/products/MP-RE--048/05.webp",
+          "alt_text": "Mirrors Series 4 (MP-RE--048) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 7090
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-49",
+      "sku": "MP-ROL-049",
+      "name": "428H chain kit Series 4",
+      "primary_image": "/storage/products/MP-ROL-049/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-ROL-049/01.webp",
+          "url": "/storage/products/MP-ROL-049/01.webp",
+          "legacy_path": "/images/products/MP-ROL-049/01.webp",
+          "alt_text": "428H chain kit Series 4 (MP-ROL-049) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 15942
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-ROL-049/02.webp",
+          "url": "/storage/products/MP-ROL-049/02.webp",
+          "legacy_path": "/images/products/MP-ROL-049/02.webp",
+          "alt_text": "428H chain kit Series 4 (MP-ROL-049) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 15178
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-ROL-049/03.webp",
+          "url": "/storage/products/MP-ROL-049/03.webp",
+          "legacy_path": "/images/products/MP-ROL-049/03.webp",
+          "alt_text": "428H chain kit Series 4 (MP-ROL-049) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6852
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-ROL-049/04.webp",
+          "url": "/storage/products/MP-ROL-049/04.webp",
+          "legacy_path": "/images/products/MP-ROL-049/04.webp",
+          "alt_text": "428H chain kit Series 4 (MP-ROL-049) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 13178
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-ROL-049/05.webp",
+          "url": "/storage/products/MP-ROL-049/05.webp",
+          "legacy_path": "/images/products/MP-ROL-049/05.webp",
+          "alt_text": "428H chain kit Series 4 (MP-ROL-049) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 14598
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-50",
+      "sku": "MP-MOT-050",
+      "name": "Brake fluid Series 4",
+      "primary_image": "/storage/products/MP-MOT-050/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-MOT-050/01.webp",
+          "url": "/storage/products/MP-MOT-050/01.webp",
+          "legacy_path": "/images/products/MP-MOT-050/01.webp",
+          "alt_text": "Brake fluid Series 4 (MP-MOT-050) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 9196
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-MOT-050/02.webp",
+          "url": "/storage/products/MP-MOT-050/02.webp",
+          "legacy_path": "/images/products/MP-MOT-050/02.webp",
+          "alt_text": "Brake fluid Series 4 (MP-MOT-050) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8574
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-MOT-050/03.webp",
+          "url": "/storage/products/MP-MOT-050/03.webp",
+          "legacy_path": "/images/products/MP-MOT-050/03.webp",
+          "alt_text": "Brake fluid Series 4 (MP-MOT-050) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3854
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-MOT-050/04.webp",
+          "url": "/storage/products/MP-MOT-050/04.webp",
+          "legacy_path": "/images/products/MP-MOT-050/04.webp",
+          "alt_text": "Brake fluid Series 4 (MP-MOT-050) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 8750
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-MOT-050/05.webp",
+          "url": "/storage/products/MP-MOT-050/05.webp",
+          "legacy_path": "/images/products/MP-MOT-050/05.webp",
+          "alt_text": "Brake fluid Series 4 (MP-MOT-050) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 5394
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-51",
+      "sku": "MP-SKF-051",
+      "name": "Wheel bearings Series 4",
+      "primary_image": "/storage/products/MP-SKF-051/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-SKF-051/01.webp",
+          "url": "/storage/products/MP-SKF-051/01.webp",
+          "legacy_path": "/images/products/MP-SKF-051/01.webp",
+          "alt_text": "Wheel bearings Series 4 (MP-SKF-051) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 9816
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-SKF-051/02.webp",
+          "url": "/storage/products/MP-SKF-051/02.webp",
+          "legacy_path": "/images/products/MP-SKF-051/02.webp",
+          "alt_text": "Wheel bearings Series 4 (MP-SKF-051) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9814
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-SKF-051/03.webp",
+          "url": "/storage/products/MP-SKF-051/03.webp",
+          "legacy_path": "/images/products/MP-SKF-051/03.webp",
+          "alt_text": "Wheel bearings Series 4 (MP-SKF-051) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 2486
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-SKF-051/04.webp",
+          "url": "/storage/products/MP-SKF-051/04.webp",
+          "legacy_path": "/images/products/MP-SKF-051/04.webp",
+          "alt_text": "Wheel bearings Series 4 (MP-SKF-051) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 9178
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-SKF-051/05.webp",
+          "url": "/storage/products/MP-SKF-051/05.webp",
+          "legacy_path": "/images/products/MP-SKF-051/05.webp",
+          "alt_text": "Wheel bearings Series 4 (MP-SKF-051) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 2662
+        }
+      ]
+    },
+    {
+      "frontend_id": "prod-52",
+      "sku": "MP-NGK-052",
+      "name": "LMAR8A-9 plug Series 4",
+      "primary_image": "/storage/products/MP-NGK-052/01.webp",
+      "image_count": 5,
+      "images": [
+        {
+          "filename": "01.webp",
+          "storage_path": "products/MP-NGK-052/01.webp",
+          "url": "/storage/products/MP-NGK-052/01.webp",
+          "legacy_path": "/images/products/MP-NGK-052/01.webp",
+          "alt_text": "LMAR8A-9 plug Series 4 (MP-NGK-052) - View 1",
+          "display_order": 0,
+          "is_primary": true,
+          "mime_type": "image/webp",
+          "size_bytes": 4444
+        },
+        {
+          "filename": "02.webp",
+          "storage_path": "products/MP-NGK-052/02.webp",
+          "url": "/storage/products/MP-NGK-052/02.webp",
+          "legacy_path": "/images/products/MP-NGK-052/02.webp",
+          "alt_text": "LMAR8A-9 plug Series 4 (MP-NGK-052) - View 2",
+          "display_order": 1,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6304
+        },
+        {
+          "filename": "03.webp",
+          "storage_path": "products/MP-NGK-052/03.webp",
+          "url": "/storage/products/MP-NGK-052/03.webp",
+          "legacy_path": "/images/products/MP-NGK-052/03.webp",
+          "alt_text": "LMAR8A-9 plug Series 4 (MP-NGK-052) - View 3",
+          "display_order": 2,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 4984
+        },
+        {
+          "filename": "04.webp",
+          "storage_path": "products/MP-NGK-052/04.webp",
+          "url": "/storage/products/MP-NGK-052/04.webp",
+          "legacy_path": "/images/products/MP-NGK-052/04.webp",
+          "alt_text": "LMAR8A-9 plug Series 4 (MP-NGK-052) - View 4",
+          "display_order": 3,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 6634
+        },
+        {
+          "filename": "05.webp",
+          "storage_path": "products/MP-NGK-052/05.webp",
+          "url": "/storage/products/MP-NGK-052/05.webp",
+          "legacy_path": "/images/products/MP-NGK-052/05.webp",
+          "alt_text": "LMAR8A-9 plug Series 4 (MP-NGK-052) - View 5",
+          "display_order": 4,
+          "is_primary": false,
+          "mime_type": "image/webp",
+          "size_bytes": 3330
+        }
+      ]
+    }
+  ]
+}

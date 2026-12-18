@@ -9,7 +9,6 @@ from typing import List, Optional
 
 from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
-from pydantic_extra_types.payment import PaymentCardNumber
 
 
 class Settings(BaseSettings):
@@ -52,6 +51,7 @@ class Settings(BaseSettings):
     # Redis
     # -------------------------------------------------------------------------
     REDIS_URL: str = "redis://localhost:6379/0"
+    REDIS_PROTOCOL: int = 2
     REDIS_MAX_CONNECTIONS: int = 50
     REDIS_SOCKET_TIMEOUT: int = 5
     REDIS_SOCKET_CONNECT_TIMEOUT: int = 5
@@ -60,8 +60,9 @@ class Settings(BaseSettings):
     # JWT Authentication
     # -------------------------------------------------------------------------
     JWT_SECRET_KEY: str = Field(
+        default="dev-only-jwt-secret-key-change-before-production-minimum-64-chars!!",
         min_length=32,
-        description="Secret key for JWT signing (HS256) or path to private key (RS256)",
+        description="Secret key for JWT signing (HS256) or key encryption",
     )
     JWT_ALGORITHM: str = "RS256"
     JWT_PRIVATE_KEY_PATH: str = "./keys/jwt_private.pem"
@@ -70,11 +71,20 @@ class Settings(BaseSettings):
     REFRESH_TOKEN_EXPIRE_DAYS: int = 30
     REFRESH_TOKEN_ROTATION: bool = True
     REFRESH_TOKEN_REUSE_DETECTION: bool = True
+    PII_ENCRYPTION_KEY: str = Field(
+        default="dev-only-pii-aes-key-change-before-production-32bytes!",
+        min_length=32,
+        description="Secret key used to derive AES-256-GCM key for PII encryption",
+    )
 
     # -------------------------------------------------------------------------
     # OTP Settings (Customer Authentication)
     # -------------------------------------------------------------------------
-    OTP_SECRET_KEY: str = Field(min_length=32, description="Secret key for OTP hashing")
+    OTP_SECRET_KEY: str = Field(
+        default="dev-only-otp-secret-key-change-before-production-32chars!",
+        min_length=32,
+        description="Secret key for OTP hashing",
+    )
     OTP_EXPIRE_SECONDS: int = 300
     OTP_RESEND_SECONDS: int = 60
     OTP_MAX_ATTEMPTS: int = 5
@@ -85,10 +95,11 @@ class Settings(BaseSettings):
     # -------------------------------------------------------------------------
     # SMTP Email
     # -------------------------------------------------------------------------
+    SMTP_ENABLED: bool = False
     SMTP_HOST: str = "smtp.gmail.com"
     SMTP_PORT: int = 587
-    SMTP_USERNAME: str
-    SMTP_PASSWORD: str
+    SMTP_USERNAME: str = ""
+    SMTP_PASSWORD: str = ""
     SMTP_FROM_EMAIL: str = "noreply@motoparts.example"
     SMTP_FROM_NAME: str = "MotoParts"
     SMTP_USE_TLS: bool = True
@@ -158,6 +169,7 @@ class Settings(BaseSettings):
     # -------------------------------------------------------------------------
     # Security
     # -------------------------------------------------------------------------
+    RATE_LIMIT_ENABLED: bool = True
     RATE_LIMIT_AUTH_SEND_OTP: int = 5
     RATE_LIMIT_AUTH_VERIFY_OTP: int = 10
     RATE_LIMIT_AUTH_LOGIN: int = 10

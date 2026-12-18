@@ -13,11 +13,9 @@ from typing import Any, Dict, Optional, Tuple
 import argon2
 from argon2 import PasswordHasher
 from cryptography.hazmat.primitives import serialization
-from cryptography.hazmat.primitives.asymmetric import rsa, padding
-from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.primitives.asymmetric import rsa
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from jose import jwt, JWTError
-from passlib.context import CryptContext
-from pydantic import SecretStr
 
 from app.core.config import settings
 
@@ -46,7 +44,7 @@ def verify_password(plain_password: str, hashed_password: str) -> bool:
     """Verify a password against its Argon2id hash."""
     try:
         return _password_hasher.verify(hashed_password, plain_password)
-    except argon2.exceptions.VerificationError:
+    except (argon2.exceptions.VerificationError, argon2.exceptions.InvalidHashError):
         return False
 
 
@@ -306,3 +304,30 @@ def verify_password_reset_token(raw_token: str, stored_hash: str) -> bool:
 def hash_refresh_token(token: str) -> str:
     """Hash refresh token for storage (SHA-256)."""
     return hashlib.sha256(token.encode()).hexdigest()
+
+
+# -----------------------------------------------------------------------------
+# PII Field Encryption (AES-256-GCM)
+# -----------------------------------------------------------------------------
+def _derive_pii_key() -> bytes:
+    return hashlib.sha256(settings.PII_ENCRYPTION_KEY.encode("utf-8")).digest()
+
+
+def encrypt_pii(plaintext: Optional[str]) -> Optional[str]:
+    """Encrypt sensitive PII field using AES-256-GCM."""
+    if not plaintext:
+        return plaintext
+    aesgcm = AESGCM(_derive_pii_key())
+    nonce = secrets.token_bytes(12)
+    ciphertext = aesgcm.encrypt(nonce, plaintext.encode("utf-8"), None)
+    return base64.urlsafe_b64encode(nonce + ciphertext).decode("ascii")
+
+
+def decrypt_pii(token: Optional[str]) -> Optional[str]:
+    """Decrypt sensitive PII field encrypted with encrypt_pii."""
+    if not token:
+        return token
+    raw = base64.urlsafe_b64decode(token.encode("ascii"))
+    nonce, ciphertext = raw[:12], raw[12:]
+    aesgcm = AESGCM(_derive_pii_key())
+    return aesgcm.decrypt(nonce, ciphertext, None).decode("utf-8")
