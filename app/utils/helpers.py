@@ -3,7 +3,7 @@ Shared helper utilities: UUID parsing, slugification, request metadata, and form
 """
 import re
 import uuid
-from decimal import Decimal, ROUND_HALF_UP
+from decimal import ROUND_HALF_UP, Decimal
 from typing import Optional
 
 from fastapi import Request

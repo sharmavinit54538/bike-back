@@ -9,6 +9,12 @@ from sqlalchemy import func, or_, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
+from app.api.v1.endpoints.bikes import (
+    resolve_bike_brand,
+    resolve_bike_model,
+    resolve_bike_variant,
+    resolve_bike_year,
+)
 from app.core.exceptions import NotFoundError, ValidationError
 from app.core.permissions import require_customer
 from app.database.session import get_db
@@ -17,12 +23,6 @@ from app.models.enums import CompatibilityStatus
 from app.models.user import User
 from app.schemas.bike import GarageBikeCreate
 from app.schemas.common import build_pagination_meta, ok_response
-from app.api.v1.endpoints.bikes import (
-    resolve_bike_brand,
-    resolve_bike_model,
-    resolve_bike_variant,
-    resolve_bike_year,
-)
 from app.utils.helpers import try_parse_uuid
 
 router = APIRouter(prefix="/garage", tags=["Customer Garage"])

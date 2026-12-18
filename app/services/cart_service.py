@@ -99,6 +99,7 @@ async def _load_cart_full(db: AsyncSession, cart_id: uuid.UUID) -> Cart:
             .selectinload(Product.images),
         )
         .where(Cart.id == cart_id)
+        .execution_options(populate_existing=True)
     )
     return res.scalar_one()
 
@@ -446,6 +447,7 @@ async def apply_cart_coupon(
         raise_on_invalid=True,
     )
     full_cart.coupon_id = coupon.id
+    full_cart.coupon = coupon
     await db.flush()
     return await serialize_cart(db, full_cart, user_id=user.id if user else None)
 
@@ -458,6 +460,7 @@ async def remove_cart_coupon(
 ) -> dict[str, Any]:
     cart = await get_or_create_cart(db, user=user, session_id=session_id)
     cart.coupon_id = None
+    cart.coupon = None
     await db.flush()
     return await serialize_cart(db, cart, user_id=user.id if user else None)
 

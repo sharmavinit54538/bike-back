@@ -1,7 +1,6 @@
 """
 Delivery partner workflow endpoints (/api/v1/delivery).
 """
-import uuid
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from typing import Any, Optional
@@ -31,7 +30,7 @@ from app.models.delivery import (
     DeliveryProof,
 )
 from app.models.enums import NotificationType, OrderStatus, PaymentMethod, PaymentStatus
-from app.models.order import Order, OrderStatusHistory, Payment, PaymentTransaction
+from app.models.order import Order, OrderStatusHistory, PaymentTransaction
 from app.models.user import DeliveryProfile, User
 from app.schemas.common import build_pagination_meta, ok_response
 from app.schemas.delivery import (
@@ -333,7 +332,7 @@ async def complete_delivery(
 
     otp_row.attempts += 1
     if not otp_manager.verify_otp(payload.otp, str(assignment.id), otp_row.otp_hash):
-        await db.flush()
+        await db.commit()
         raise DeliveryOTPInvalidError()
 
     otp_row.verified_at = now

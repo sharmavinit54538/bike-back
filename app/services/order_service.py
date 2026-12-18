@@ -3,16 +3,16 @@ Checkout validation, totals calculation, idempotent order creation, and order li
 """
 import hashlib
 import json
-import uuid
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from typing import Any, Optional
 
 from fastapi import Request
-from sqlalchemy import func, or_, select, text
+from sqlalchemy import func, select, text
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
+from app.api.v1.endpoints.customers import check_pincode_serviceability
 from app.core.exceptions import (
     AddressNotServiceableError,
     IdempotencyKeyError,
@@ -35,7 +35,6 @@ from app.models.order import (
     PaymentTransaction,
 )
 from app.models.user import Address, CustomerProfile, User
-from app.api.v1.endpoints.customers import check_pincode_serviceability
 from app.services.cart_service import (
     compute_shipping_and_totals,
     validate_and_compute_coupon_discount,
@@ -725,8 +724,8 @@ async def cancel_customer_order(
         db, reference_type="order", reference_id=order.id, reason="cancelled", performed_by=user.id
     )
     if released == 0:
-        from app.services.inventory_service import adjust_inventory_admin
         from app.models.enums import InventoryTransactionType
+        from app.services.inventory_service import adjust_inventory_admin
 
         for item in order.items:
             await adjust_inventory_admin(

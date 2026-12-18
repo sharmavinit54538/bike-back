@@ -1,8 +1,8 @@
 """
 Application constants and default values.
 """
+import re
 from decimal import Decimal
-
 
 # -----------------------------------------------------------------------------
 # Pagination
@@ -189,8 +189,6 @@ DEFAULT_USER_ROLE = "customer"
 # -----------------------------------------------------------------------------
 # Regex Patterns
 # -----------------------------------------------------------------------------
-import re
-
 EMAIL_REGEX = re.compile(r"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$")
 PHONE_REGEX = re.compile(r"^\+91\s?\d{10}$|^\+91\s?\d{5}\s?\d{5}$")
 PINCODE_REGEX = re.compile(r"^\d{6}$")

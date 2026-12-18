@@ -297,6 +297,7 @@ async def update_address(
         addr.serviceability_checked_at = datetime.now(timezone.utc)
 
     await db.flush()
+    await db.refresh(addr)
     return ok_response(data=_serialize_address(addr), message="Address updated", request=request)
 
 
@@ -371,6 +372,7 @@ async def set_default_address(
     )
     addr.is_default = True
     await db.flush()
+    await db.refresh(addr)
     return ok_response(
         data=_serialize_address(addr), message="Default address updated", request=request
     )

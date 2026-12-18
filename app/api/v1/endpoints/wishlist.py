@@ -1,10 +1,10 @@
 """
 Customer wishlist endpoints (/api/v1/wishlist).
 """
+from fastapi import APIRouter, Depends, Request
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
-from fastapi import APIRouter, Depends, Request
 
 from app.core.exceptions import NotFoundError
 from app.core.permissions import require_customer

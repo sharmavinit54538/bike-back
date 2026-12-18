@@ -16,6 +16,7 @@ from sqlalchemy import (
     Numeric,
     String,
     Text,
+    func,
     text,
 )
 from sqlalchemy.dialects.postgresql import UUID
@@ -40,7 +41,7 @@ class DeliveryAssignment(Base, UUIDPrimaryKeyMixin, TimestampMixin):
         UUID(as_uuid=True), ForeignKey("users.id", ondelete="SET NULL"), nullable=True
     )
     assigned_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     acknowledged_at: Mapped[Optional[datetime]] = mapped_column(
         DateTime(timezone=True), nullable=True
@@ -99,7 +100,7 @@ class DeliveryAttempt(Base, UUIDPrimaryKeyMixin):
     )
     attempt_number: Mapped[int] = mapped_column(Integer, nullable=False, default=1)
     attempted_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     status: Mapped[str] = mapped_column(String(50), nullable=False)
     failure_reason: Mapped[Optional[DeliveryFailureReason]] = mapped_column(
@@ -130,7 +131,7 @@ class DeliveryOTP(Base, UUIDPrimaryKeyMixin):
     otp_hash: Mapped[str] = mapped_column(String(255), nullable=False)
     sent_to_phone: Mapped[str] = mapped_column(String(20), nullable=False)
     sent_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
     verified_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
@@ -168,7 +169,7 @@ class DeliveryProof(Base, UUIDPrimaryKeyMixin):
     latitude: Mapped[Optional[Decimal]] = mapped_column(Numeric(10, 8), nullable=True)
     longitude: Mapped[Optional[Decimal]] = mapped_column(Numeric(11, 8), nullable=True)
     captured_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     uploaded_by: Mapped[Optional[uuid.UUID]] = mapped_column(
         UUID(as_uuid=True), ForeignKey("users.id", ondelete="SET NULL"), nullable=True
@@ -241,7 +242,7 @@ class CashSettlementItem(Base, UUIDPrimaryKeyMixin):
     net_amount: Mapped[Decimal] = mapped_column(Numeric(12, 2), nullable=False)
     collected_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
     created_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
 
     settlement: Mapped["CashSettlement"] = relationship(back_populates="items")

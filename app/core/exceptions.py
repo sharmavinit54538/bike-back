@@ -3,6 +3,9 @@ Custom exceptions for the application.
 """
 from typing import Any, Dict, List, Optional
 
+from fastapi import Request
+from fastapi.responses import JSONResponse
+
 
 class AppException(Exception):
     """Base application exception."""
@@ -304,10 +307,6 @@ class IdempotencyKeyError(ConflictError):
 # -------------------------------------------------------------------------
 # Exception Handlers (for FastAPI)
 # -------------------------------------------------------------------------
-from fastapi import Request
-from fastapi.responses import JSONResponse
-
-
 def create_error_response(
     request: Request,
     exc: AppException,

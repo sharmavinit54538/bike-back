@@ -17,6 +17,7 @@ from sqlalchemy import (
     Numeric,
     String,
     Text,
+    func,
     text,
 )
 from sqlalchemy.dialects.postgresql import ARRAY, JSONB, UUID
@@ -120,7 +121,7 @@ class ReturnItem(Base, UUIDPrimaryKeyMixin):
     restock_eligible: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
     restocked_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
     created_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
 
     return_request: Mapped["ReturnRequest"] = relationship(back_populates="items")
@@ -244,7 +245,7 @@ class ReviewImage(Base, UUIDPrimaryKeyMixin):
     url: Mapped[str] = mapped_column(String(500), nullable=False)
     display_order: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
     created_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
 
     review: Mapped["Review"] = relationship(back_populates="images")

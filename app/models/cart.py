@@ -50,7 +50,7 @@ class Coupon(Base, UUIDPrimaryKeyMixin, TimestampMixin, SoftDeleteMixin):
     )
     max_discount_amount: Mapped[Optional[Decimal]] = mapped_column(Numeric(12, 2), nullable=True)
     valid_from: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     valid_until: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
     usage_limit: Mapped[Optional[int]] = mapped_column(Integer, nullable=True)
@@ -111,7 +111,7 @@ class CouponUsage(Base, UUIDPrimaryKeyMixin):
     )
     discount_amount: Mapped[Decimal] = mapped_column(Numeric(12, 2), nullable=False)
     created_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
 
     __table_args__ = (
@@ -167,10 +167,10 @@ class CartItem(Base, UUIDPrimaryKeyMixin):
     price_at_add: Mapped[Decimal] = mapped_column(Numeric(12, 2), nullable=False)
     selected_variant: Mapped[Optional[str]] = mapped_column(String(100), nullable=True)
     added_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
     updated_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", onupdate=func.now(), nullable=False
+        DateTime(timezone=True), server_default=func.now(), onupdate=func.now(), nullable=False
     )
 
     cart: Mapped["Cart"] = relationship(back_populates="items")
@@ -194,7 +194,7 @@ class SavedForLaterItem(Base, UUIDPrimaryKeyMixin):
         UUID(as_uuid=True), ForeignKey("products.id", ondelete="CASCADE"), nullable=False
     )
     added_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
 
     cart: Mapped["Cart"] = relationship(back_populates="saved_items")
@@ -231,7 +231,7 @@ class WishlistItem(Base, UUIDPrimaryKeyMixin):
         UUID(as_uuid=True), ForeignKey("products.id", ondelete="CASCADE"), nullable=False
     )
     added_at: Mapped[datetime] = mapped_column(
-        DateTime(timezone=True), server_default="NOW()", nullable=False
+        DateTime(timezone=True), server_default=func.now(), nullable=False
     )
 
     wishlist: Mapped["Wishlist"] = relationship(back_populates="items")

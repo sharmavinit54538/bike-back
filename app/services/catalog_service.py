@@ -11,9 +11,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
 from app.core.constants import (
-    CACHE_TTL_BRAND_LIST,
     CACHE_TTL_CATEGORY_TREE,
-    CACHE_TTL_PRODUCT_DETAIL,
     CACHE_TTL_PRODUCT_LIST,
     CACHE_TTL_SEARCH_SUGGESTIONS,
     SEARCH_MAX_SUGGESTIONS,

@@ -14,7 +14,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.core.security import hash_password
 from app.models.cart import Coupon
 from app.models.catalog import Brand, Category, Product
-from app.models.content_system import Notification, ServiceablePostcode, ShippingZone
+from app.models.content_system import ServiceablePostcode, ShippingZone
 from app.models.enums import CouponType, UserRole, UserStatus
 from app.models.inventory import Inventory
 from app.models.user import DeliveryProfile, User

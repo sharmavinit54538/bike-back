@@ -21,12 +21,11 @@ from app.core.exceptions import (
     OTPResendCooldownError,
     ValidationError,
 )
-from app.core.permissions import get_permissions_for_role, Role
+from app.core.permissions import Role, get_permissions_for_role
 from app.core.security import (
     create_password_reset_token,
     create_token_pair,
     decode_refresh_token,
-    generate_session_id,
     hash_password,
     hash_refresh_token,
     otp_manager,
@@ -277,7 +276,7 @@ async def verify_customer_otp(
 
     if challenge.attempts >= challenge.max_attempts:
         challenge.consumed_at = now
-        await db.flush()
+        await db.commit()
         raise OTPMaxAttemptsError()
 
     challenge.attempts += 1
@@ -285,9 +284,9 @@ async def verify_customer_otp(
         remaining = max(0, challenge.max_attempts - challenge.attempts)
         if remaining == 0:
             challenge.consumed_at = now
-            await db.flush()
+            await db.commit()
             raise OTPMaxAttemptsError()
-        await db.flush()
+        await db.commit()
         raise OTPInvalidError(attempts_remaining=remaining)
 
     challenge.consumed_at = now
@@ -448,7 +447,7 @@ async def staff_password_login(
         user.failed_login_attempts += 1
         if user.failed_login_attempts >= 5:
             user.locked_until = now + timedelta(minutes=15)
-        await db.flush()
+        await db.commit()
         raise AuthenticationError(message="Invalid credentials")
 
     user.failed_login_attempts = 0
@@ -503,7 +502,7 @@ async def rotate_refresh_token(
             .where(RefreshSession.user_id == uid, RefreshSession.revoked_at.is_(None))
             .values(revoked_at=now)
         )
-        await db.flush()
+        await db.commit()
         raise AuthenticationError(message="Refresh token has been revoked")
 
     if session.expires_at <= now:
@@ -523,10 +522,6 @@ async def rotate_refresh_token(
         session_id=str(new_sid),
         additional_claims={"email": user.email},
     )
-    session.revoked_at = now
-    session.replaced_by_session_id = new_sid
-    session.last_used_at = now
-
     new_session = RefreshSession(
         id=new_sid,
         user_id=user.id,
@@ -538,6 +533,11 @@ async def rotate_refresh_token(
         last_used_at=now,
     )
     db.add(new_session)
+    await db.flush()
+
+    session.revoked_at = now
+    session.replaced_by_session_id = new_sid
+    session.last_used_at = now
     await db.flush()
 
     return {

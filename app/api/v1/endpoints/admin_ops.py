@@ -2,22 +2,22 @@
 Admin operational endpoints: Dashboard, Orders, Customers, Delivery, Returns,
 Coupons, Banners, Reviews, Shipping, Warehouses, Suppliers, CMS, Roles, Reports, Settings & Audit.
 """
-import uuid
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timezone
 from decimal import Decimal
-from typing import Any, Optional
+from typing import Optional
 
 from fastapi import APIRouter, Depends, Query, Request
-from sqlalchemy import func, or_, select, text
+from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
+from app.api.v1.endpoints.reviews import recalculate_product_rating
 from app.core.exceptions import ConflictError, NotFoundError, ValidationError
 from app.core.permissions import ROLE_PERMISSIONS, Role, require_admin
 from app.core.security import encrypt_pii, hash_password
 from app.database.session import get_db
 from app.models.cart import Coupon
-from app.models.catalog import Brand, Category, Product
+from app.models.catalog import Product
 from app.models.content_system import (
     AuditLog,
     Banner,
@@ -39,7 +39,7 @@ from app.models.enums import (
     UserStatus,
 )
 from app.models.inventory import Inventory, Supplier, Warehouse
-from app.models.order import Order, OrderItem, OrderStatusHistory
+from app.models.order import Order, OrderStatusHistory
 from app.models.returns_reviews import Refund, ReturnRequest, Review
 from app.models.user import Address, CustomerProfile, DeliveryProfile, User
 from app.schemas.admin import (
@@ -67,8 +67,7 @@ from app.services.order_service import (
     serialize_order_detail,
     serialize_order_summary,
 )
-from app.api.v1.endpoints.reviews import recalculate_product_rating
-from app.utils.helpers import make_slug, normalize_email, normalize_indian_phone, try_parse_uuid
+from app.utils.helpers import normalize_email, normalize_indian_phone, try_parse_uuid
 
 router = APIRouter(prefix="/admin", tags=["Admin - Operations & Analytics"])
 
@@ -309,7 +308,16 @@ async def admin_update_order_status(
         new_values={"status": payload.status.value},
         request=request,
     )
-    return ok_response(data=serialize_order_detail(order), message="Order status updated", request=request)
+    await db.flush()
+    refreshed = (
+        await db.execute(
+            select(Order)
+            .options(selectinload(Order.items), selectinload(Order.addresses), selectinload(Order.timeline))
+            .where(Order.id == order.id)
+            .execution_options(populate_existing=True)
+        )
+    ).scalar_one()
+    return ok_response(data=serialize_order_detail(refreshed), message="Order status updated", request=request)
 
 
 @router.post("/orders/{order_id}/assign-delivery")

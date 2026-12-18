@@ -4,14 +4,13 @@ Local and S3-compatible object storage service with file validation.
 import io
 import uuid
 from pathlib import Path
-from typing import BinaryIO, Optional
 
 import boto3
 from fastapi import UploadFile
 from PIL import Image
 
 from app.core.config import settings
-from app.core.constants import ALLOWED_DOCUMENT_TYPES, ALLOWED_IMAGE_TYPES, MAX_FILE_SIZE
+from app.core.constants import MAX_FILE_SIZE
 from app.core.exceptions import ValidationError
 
 ALLOWED_FOLDERS = {

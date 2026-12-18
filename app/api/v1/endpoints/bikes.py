@@ -1,7 +1,7 @@
 """
 Motorcycle hierarchy and part compatibility verification endpoints.
 """
-from typing import Any, Optional
+from typing import Optional
 
 from fastapi import APIRouter, Depends, Query, Request
 from sqlalchemy import func, select

@@ -3,7 +3,7 @@ Returns & Refunds customer and admin endpoints (/api/v1/returns & /api/v1/admin/
 """
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
-from typing import Any, Optional
+from typing import Any
 
 from fastapi import APIRouter, Depends, Query, Request
 from sqlalchemy import func, select, text
@@ -17,7 +17,12 @@ from app.core.exceptions import (
     ReturnNotEligibleError,
     ValidationError,
 )
-from app.core.permissions import require_admin, require_any_user, require_customer, validate_resource_ownership
+from app.core.permissions import (
+    require_admin,
+    require_any_user,
+    require_customer,
+    validate_resource_ownership,
+)
 from app.database.session import get_db
 from app.models.content_system import Notification
 from app.models.enums import (
@@ -294,6 +299,7 @@ async def _approve_return_impl(
         )
     )
     await db.flush()
+    await db.refresh(ret)
     return ret
 
 
@@ -332,6 +338,7 @@ async def _reject_return_impl(
         )
     )
     await db.flush()
+    await db.refresh(ret)
     return ret
 
 

@@ -4,14 +4,11 @@ Role-based access control (RBAC) system.
 Exactly three roles: CUSTOMER, ADMIN, DELIVERY
 """
 from enum import Enum
-from functools import wraps
-from typing import Any, Callable, List, Optional, Set
+from typing import Any, List, Set
 
-from fastapi import Depends, HTTPException, status
+from fastapi import Depends
 
-from app.core.config import settings
 from app.core.exceptions import AuthorizationError
-from app.core.security import decode_access_token
 from app.dependencies.auth import get_current_user
 from app.models.user import User
 
