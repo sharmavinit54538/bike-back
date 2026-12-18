@@ -195,6 +195,7 @@ async def create_return_request(
     loaded = (
         await db.execute(
             select(ReturnRequest)
+            .execution_options(populate_existing=True)
             .options(selectinload(ReturnRequest.items), selectinload(ReturnRequest.refund))
             .where(ReturnRequest.id == ret.id)
         )
@@ -415,6 +416,7 @@ async def schedule_or_complete_return_pickup(
         ret.status = ReturnStatus.PICKUP_SCHEDULED
         ret.pickup_scheduled_at = now
     await db.flush()
+    await db.refresh(ret)
     return ok_response(data=_serialize_return(ret), message="Return pickup updated", request=request)
 
 

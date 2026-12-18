@@ -173,6 +173,20 @@ def create_app(
             name="product_images_legacy",
         )
 
+    @app.get("/", tags=["Health"])
+    async def root() -> dict[str, object]:
+        return {
+            "name": cfg.APP_NAME,
+            "version": "1.0.0",
+            "environment": cfg.APP_ENV,
+            "status": "running",
+            "docs_url": "/docs",
+            "redoc_url": "/redoc",
+            "openapi_url": "/openapi.json",
+            "health_url": "/health",
+            "api_prefix": cfg.API_PREFIX,
+        }
+
     @app.get("/health/live", tags=["Health"])
     async def health_live() -> dict[str, str]:
         return {"status": "alive"}

@@ -287,6 +287,7 @@ async def admin_create_product(
     loaded = (
         await db.execute(
             select(Product)
+            .execution_options(populate_existing=True)
             .options(
                 selectinload(Product.brand),
                 selectinload(Product.category),
@@ -410,6 +411,7 @@ async def admin_update_product(
     loaded = (
         await db.execute(
             select(Product)
+            .execution_options(populate_existing=True)
             .options(
                 selectinload(Product.brand),
                 selectinload(Product.category),

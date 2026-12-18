@@ -6,7 +6,7 @@ import json
 import uuid
 from typing import Any, Optional
 
-from sqlalchemy import func, or_, select
+from sqlalchemy import func, or_, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
@@ -353,8 +353,13 @@ async def get_product_detail(
     product = res.scalar_one_or_none()
     if product is None:
         raise NotFoundError(message="Product not found", resource_type="product")
-    product.view_count += 1
-    await db.flush()
+    await db.execute(
+        update(Product)
+        .where(Product.id == product.id)
+        .values(view_count=Product.view_count + 1)
+        .execution_options(synchronize_session=False)
+    )
+    product.view_count = int(product.view_count or 0) + 1
     return product
 
 

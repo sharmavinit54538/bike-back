@@ -680,6 +680,7 @@ async def get_customer_order(
     uid = try_parse_uuid(order_id)
     stmt = (
         select(Order)
+        .execution_options(populate_existing=True)
         .options(
             selectinload(Order.items),
             selectinload(Order.addresses),

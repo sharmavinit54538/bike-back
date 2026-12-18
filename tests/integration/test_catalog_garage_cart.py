@@ -165,6 +165,17 @@ async def test_catalog_compatibility_garage_cart_merge_and_wishlist(
     assert p_list.status_code == 200
     assert len(p_list.json()["data"]) == 1
 
+    # Product detail by slug alias, /slug/{slug}, and UUID
+    p_detail_id = await client.get(f"/api/v1/products/{prod.id}")
+    assert p_detail_id.status_code == 200
+    assert p_detail_id.json()["data"]["sku"] == "MP-BRM-001"
+    p_detail_slug = await client.get(f"/api/v1/products/slug/{prod.slug}")
+    assert p_detail_slug.status_code == 200
+    assert p_detail_slug.json()["data"]["slug"] == prod.slug
+    p_detail_alt = await client.get(f"/api/v1/products/{prod.slug}")
+    assert p_detail_alt.status_code == 200
+    assert p_detail_alt.json()["data"]["discount_percentage"] == 15.0
+
     suggest = await client.get("/api/v1/search/suggestions?q=Brembo")
     assert suggest.status_code == 200 and len(suggest.json()["data"]) >= 1
 

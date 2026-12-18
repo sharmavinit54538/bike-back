@@ -249,6 +249,7 @@ async def create_address(
     )
     db.add(addr)
     await db.flush()
+    await db.refresh(addr)
     return ok_response(data=_serialize_address(addr), message="Address created", request=request)
 
 
