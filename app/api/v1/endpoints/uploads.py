@@ -1,8 +1,12 @@
 """File upload endpoints for images and documents."""
+from typing import Optional
+
 from fastapi import APIRouter, Depends, File, Form, Request, UploadFile
 
 from app.core.constants import ALLOWED_DOCUMENT_TYPES, ALLOWED_IMAGE_TYPES
+from app.dependencies.auth import get_current_user_optional
 from app.dependencies.services import get_storage_service
+from app.models.user import User
 from app.schemas.upload import ApiResponse, UploadedFileData
 from app.services.storage_service import StorageService
 
@@ -15,6 +19,7 @@ async def upload_image(
     file: UploadFile = File(...),
     folder: str = Form("products"),
     storage: StorageService = Depends(get_storage_service),
+    current_user: Optional[User] = Depends(get_current_user_optional),
 ) -> ApiResponse[UploadedFileData]:
     """Upload and validate an image to configured local or S3 storage."""
     stored = await storage.save_upload(
@@ -41,6 +46,7 @@ async def upload_document(
     file: UploadFile = File(...),
     folder: str = Form("documents"),
     storage: StorageService = Depends(get_storage_service),
+    current_user: Optional[User] = Depends(get_current_user_optional),
 ) -> ApiResponse[UploadedFileData]:
     """Upload and validate a PDF or image document to configured storage."""
     stored = await storage.save_upload(

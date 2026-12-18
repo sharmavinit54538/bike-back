@@ -1,16 +1,17 @@
-"""FastAPI application entrypoint, static storage mounts, and health checks."""
+"""FastAPI application entrypoint, middleware, static storage mounts, and health checks."""
 from __future__ import annotations
 
 import time
-import uuid
-from collections.abc import AsyncIterator, Awaitable, Callable
+from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Optional
 
 from fastapi import FastAPI, Request, Response, status
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.middleware.trustedhost import TrustedHostMiddleware
+from fastapi.responses import JSONResponse, ORJSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from app.api.v1.router import api_router
@@ -25,6 +26,7 @@ from app.core.logging import get_logger, setup_logging
 from app.database.redis import check_redis_health, close_redis
 from app.database.session import check_db_health, close_db
 from app.dependencies.services import get_product_image_service, get_storage_service
+from app.middleware.security import RequestContextAndSecurityMiddleware
 from app.services.product_image_service import DEFAULT_SEED_IMAGES_DIR, ProductImageService
 from app.services.storage_service import StorageService
 
@@ -72,6 +74,7 @@ def create_app(
     @asynccontextmanager
     async def lifespan(_: FastAPI) -> AsyncIterator[None]:
         setup_logging()
+        Path(cfg.LOCAL_STORAGE_PATH).mkdir(parents=True, exist_ok=True)
         if image_service.backend == "local" and DEFAULT_SEED_IMAGES_DIR.is_dir():
             result = image_service.sync_seed_product_images(DEFAULT_SEED_IMAGES_DIR)
             logger.info("product_images_synced", **result)
@@ -82,31 +85,72 @@ def create_app(
     app = FastAPI(
         title=cfg.APP_NAME,
         version="1.0.0",
+        description="Production-ready MotoParts E-Commerce Backend API (Customer, Admin & Delivery).",
         debug=cfg.APP_DEBUG,
+        docs_url="/docs",
+        redoc_url="/redoc",
+        openapi_url="/openapi.json",
+        default_response_class=ORJSONResponse,
         lifespan=lifespan,
     )
 
+    app.add_middleware(RequestContextAndSecurityMiddleware)
     app.add_middleware(
         CORSMiddleware,
         allow_origins=cfg.CORS_ORIGINS,
         allow_credentials=True,
         allow_methods=["*"],
         allow_headers=["*"],
+        expose_headers=["X-Request-ID"],
     )
-
-    @app.middleware("http")
-    async def request_id_middleware(
-        request: Request,
-        call_next: Callable[[Request], Awaitable[Response]],
-    ) -> Response:
-        request_id = request.headers.get("X-Request-ID") or f"req_{uuid.uuid4().hex[:12]}"
-        request.state.request_id = request_id
-        response = await call_next(request)
-        response.headers["X-Request-ID"] = request_id
-        return response
+    if cfg.ALLOWED_HOSTS and "*" not in cfg.ALLOWED_HOSTS:
+        app.add_middleware(TrustedHostMiddleware, allowed_hosts=cfg.ALLOWED_HOSTS)
 
     app.add_exception_handler(AppException, _handle_app_exception)
     app.add_exception_handler(ValidationError, _handle_validation_exception)
+
+    @app.exception_handler(RequestValidationError)
+    async def request_validation_exception_handler(
+        request: Request, exc: RequestValidationError
+    ) -> JSONResponse:
+        request_id = getattr(request.state, "request_id", "unknown")
+        errors = []
+        for err in exc.errors():
+            loc = ".".join(str(part) for part in err.get("loc", []) if part != "body")
+            errors.append(
+                {
+                    "field": loc or None,
+                    "message": err.get("msg", "Invalid input"),
+                    "code": str(err.get("type", "VALIDATION_ERROR")).upper(),
+                }
+            )
+        return JSONResponse(
+            status_code=422,
+            content={
+                "success": False,
+                "message": "Validation failed",
+                "error_code": "VALIDATION_ERROR",
+                "errors": errors,
+                "details": {},
+                "request_id": request_id,
+            },
+        )
+
+    @app.exception_handler(Exception)
+    async def unhandled_exception_handler(request: Request, exc: Exception) -> JSONResponse:
+        request_id = getattr(request.state, "request_id", "unknown")
+        logger.exception("unhandled_exception", request_id=request_id, error=str(exc))
+        return JSONResponse(
+            status_code=500,
+            content={
+                "success": False,
+                "message": "An unexpected error occurred",
+                "error_code": "INTERNAL_ERROR",
+                "errors": [],
+                "details": {"detail": str(exc)} if cfg.is_development else {},
+                "request_id": request_id,
+            },
+        )
 
     app.dependency_overrides[get_storage_service] = lambda: storage
     app.dependency_overrides[get_product_image_service] = lambda: image_service

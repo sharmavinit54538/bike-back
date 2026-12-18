@@ -1,1 +1,1 @@
-"""Backend maintenance and seeding scripts package."""
+"""Database management and seed scripts."""
