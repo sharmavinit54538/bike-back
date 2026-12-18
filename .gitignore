@@ -1,0 +1,94 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Database
+*.sqlite
+*.db
+*.sql
+
+# Migrations (keep alembic/versions but ignore __pycache__)
+alembic/__pycache__/
+alembic/versions/__pycache__/
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.whl
+
+# Docker
+.docker/
+
+# Local storage
+storage/
+uploads/
+media/
+
+# Keys (generate in deployment)
+keys/
+*.pem
+*.key
+*.crt
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Type checking
+*.pyi
+.pyre/
+
+# Profiling
+*.prof
+*.pstat
+
+# Editors
+*.sublime-project
+*.sublime-workspace
+
+# Environment specific
+.env.production
+.env.staging

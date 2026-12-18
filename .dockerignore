@@ -1,0 +1,76 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Database
+*.sqlite
+*.db
+
+# Local storage
+storage/
+uploads/
+media/
+
+# Keys
+keys/
+*.pem
+*.key
+*.crt
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Documentation (optional - keep for reference)
+docs/
+
+# Tests (optional - not needed in production image)
+tests/
+
+# Scripts (optional - not needed in production image)
+scripts/
+
+# Docker
+.docker/
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Temporary
+tmp/
+temp/
+*.tmp
